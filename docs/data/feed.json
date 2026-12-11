@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T19:03:31.304Z",
-  "status": "partial",
-  "message": "Predicțiile au fost primite, dar nu există cote reale eligibile pentru strategii.",
+  "updatedAt": "2026-12-11T20:17:47.491Z",
+  "status": "ready",
+  "message": "11 selecții reale au trecut validarea pentru intervalul curent.",
   "calls": 5,
   "events": [
     {
-      "id": 607692,
-      "startsAt": "2026-12-10T19:45:00Z",
+      "id": 654838,
+      "startsAt": "2026-12-11T20:30:00Z",
       "sport": "Fotbal",
-      "competition": "Ligue 3",
-      "homeTeam": "US Orléans",
-      "awayTeam": "Stade Malherbe Caen",
-      "providerConfidence": 37.6,
+      "competition": "LigaPro Serie A",
+      "homeTeam": "Mushuc Runa SC",
+      "awayTeam": "Deportivo Cuenca",
+      "providerConfidence": 48.8,
       "providerSignals": [
         {
           "label": "Peste 1.5 goluri",
-          "probability": 75.1,
+          "probability": 76.8,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 72.3,
+          "probability": 74.6,
           "recommended": false
         },
         {
-          "label": "Sub 3.5 goluri",
-          "probability": 69.1,
+          "label": "X2",
+          "probability": 74.2,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 59.27,
+      "contextScore": 64.74,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -44,298 +44,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 37.6,
-          "draw": 27.7,
-          "away": 34.7
+          "home": 25.8,
+          "draw": 25.4,
+          "away": 48.8
         },
         "goals": {
-          "over15": 75.1,
-          "over25": 52.8,
-          "over35": 30.9
-        },
-        "btts": {
-          "yes": 57.2
-        },
-        "corners": {
-          "over85": 58.8,
-          "over95": 47,
-          "over105": 35.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.63,
-        "away": 1
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601388,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "KF Egnatia",
-      "awayTeam": "FK Kauno Žalgiris",
-      "providerConfidence": 55.79,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 80.4,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.63,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 55.8,
-          "draw": 24.6,
-          "away": 19.6
-        },
-        "goals": {
-          "over15": 76,
-          "over25": 53.5,
-          "over35": 33.3
-        },
-        "btts": {
-          "yes": 53.8
-        },
-        "corners": {
-          "over85": 62.9,
-          "over95": 51.2,
-          "over105": 39.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.1,
-        "away": 0.9
-      },
-      "mostLikelyScore": "2-0"
-    },
-    {
-      "id": 601290,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Red Bull Salzburg",
-      "awayTeam": "AC Sparta Praha",
-      "providerConfidence": 48.23,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 82.7,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.9,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 72.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.78,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 48.2,
-          "draw": 24.1,
-          "away": 27.7
-        },
-        "goals": {
-          "over15": 82.7,
-          "over25": 64,
-          "over35": 42.7
-        },
-        "btts": {
-          "yes": 64.4
-        },
-        "corners": {
-          "over85": 64.2,
-          "over95": 52.6,
-          "over105": 41.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.07,
-        "away": 1.2
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601392,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "Mjällby AIF",
-      "awayTeam": "Pafos FC",
-      "providerConfidence": 39.94,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 73.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.8,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 70.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.93,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 39.9,
-          "draw": 28.1,
-          "away": 31.9
-        },
-        "goals": {
-          "over15": 73.6,
-          "over25": 50.1,
-          "over35": 29.6
-        },
-        "btts": {
-          "yes": 55.3
-        },
-        "corners": {
-          "over85": 57.9,
-          "over95": 46.1,
-          "over105": 34.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.49,
-        "away": 1.28
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601376,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "HNK Hajduk Split",
-      "awayTeam": "FC Nordsjælland",
-      "providerConfidence": 37.21,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.2,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 66.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.15,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 37.2,
-          "draw": 27.8,
-          "away": 35
-        },
-        "goals": {
-          "over15": 75.8,
-          "over25": 53.1,
-          "over35": 33.3
+          "over15": 76.8,
+          "over25": 55.3,
+          "over35": 33.9
         },
         "btts": {
           "yes": 57.9
         },
         "corners": {
-          "over85": 53.2,
-          "over95": 41.4,
-          "over105": 29.5
+          "over85": 60.6,
+          "over95": 48.9,
+          "over105": 37.2
         }
       },
       "oddsStatus": "pending",
@@ -346,37 +70,37 @@
       "selections": [],
       "expectedGoals": {
         "home": 1.61,
-        "away": 1.49
+        "away": 1.17
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 224262,
-      "startsAt": "2026-12-10T20:00:00Z",
+      "id": 607441,
+      "startsAt": "2026-12-12T04:00:00Z",
       "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Leicester City",
-      "awayTeam": "Sheffield Wednesday",
-      "providerConfidence": 57.95,
+      "competition": "A-League Men",
+      "homeTeam": "Auckland FC",
+      "awayTeam": "Sydney FC",
+      "providerConfidence": 38.86,
       "providerSignals": [
         {
           "label": "Peste 1.5 goluri",
-          "probability": 83.3,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 79.7,
+          "probability": 74.1,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 78.4,
+          "probability": 72.3,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 69.8,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 67.1,
+      "contextScore": 60,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -389,201 +113,108 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 58,
-          "draw": 21.7,
-          "away": 20.4
+          "home": 38.9,
+          "draw": 27.7,
+          "away": 33.4
         },
         "goals": {
-          "over15": 83.3,
-          "over25": 65.4,
-          "over35": 42.1
+          "over15": 74.1,
+          "over25": 50.8,
+          "over35": 30.2
         },
         "btts": {
-          "yes": 62
+          "yes": 55.6
         },
         "corners": {
-          "over85": 70.6,
-          "over95": 59.3,
-          "over105": 48.9
+          "over85": 57.1,
+          "over95": 45.3,
+          "over105": 33.4
         }
       },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
+      "oddsStatus": "live",
+      "oddsUpdatedAt": "2026-12-11T20:02:48Z",
       "oddsNextUpdateAt": null,
       "oddsRefreshSeconds": null,
       "oddsUpdateReason": null,
-      "selections": [],
+      "selections": [
+        {
+          "id": "9771-over_under_15-over",
+          "eventId": 607441,
+          "market": "over_under_15",
+          "outcome": "over",
+          "label": "Peste 1.5 goluri",
+          "probability": 74.1,
+          "odds": 1.25,
+          "openingOdds": null,
+          "impliedProbability": 80,
+          "fairOdds": 1.35,
+          "edge": -5.9,
+          "expectedValue": -7.37,
+          "contextScore": 60,
+          "confidence": 38.86,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T20:02:48Z",
+          "oddsNextUpdateAt": null
+        },
+        {
+          "id": "9771-btts-yes",
+          "eventId": 607441,
+          "market": "btts",
+          "outcome": "yes",
+          "label": "Ambele echipe marchează",
+          "probability": 55.6,
+          "odds": 1.67,
+          "openingOdds": null,
+          "impliedProbability": 59.88,
+          "fairOdds": 1.799,
+          "edge": -4.28,
+          "expectedValue": -7.15,
+          "contextScore": 60,
+          "confidence": 38.86,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T20:02:48Z",
+          "oddsNextUpdateAt": null
+        }
+      ],
       "expectedGoals": {
-        "home": 1.89,
-        "away": 1.08
+        "home": 1.68,
+        "away": 1.1
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 601192,
-      "startsAt": "2026-12-10T20:00:00Z",
+      "id": 212371,
+      "startsAt": "2026-12-12T05:00:00Z",
       "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Benfica",
-      "awayTeam": "OFI Crete",
-      "providerConfidence": 86.59,
+      "competition": "J1 League",
+      "homeTeam": "Shimizu S-Pulse",
+      "awayTeam": "Vissel Kobe",
+      "providerConfidence": 46.23,
       "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 95.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 91.1,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 88.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 73.93,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 86.6,
-          "draw": 8.8,
-          "away": 4.5
-        },
-        "goals": {
-          "over15": 88.7,
-          "over25": 75.4,
-          "over35": 54.3
-        },
-        "btts": {
-          "yes": 45.9
-        },
-        "corners": {
-          "over85": 72.4,
-          "over95": 61.4,
-          "over105": 51.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.81,
-        "away": 0.7
-      },
-      "mostLikelyScore": "2-0"
-    },
-    {
-      "id": 601198,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Bournemouth",
-      "awayTeam": "FC Viktoria Plzeň",
-      "providerConfidence": 73.5,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 89.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 83.7,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 82.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 69.43,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 73.5,
-          "draw": 16.3,
-          "away": 10.2
-        },
-        "goals": {
-          "over15": 82.8,
-          "over25": 64.3,
-          "over35": 43.2
-        },
-        "btts": {
-          "yes": 51.2
-        },
-        "corners": {
-          "over85": 61.5,
-          "over95": 49.7,
-          "over105": 38.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.62,
-        "away": 0.76
-      },
-      "mostLikelyScore": "2-0"
-    },
-    {
-      "id": 601242,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Lech Poznań",
-      "awayTeam": "Ferencváros TC",
-      "providerConfidence": 39.26,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.7,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73,
-          "recommended": false
-        },
         {
           "label": "X2",
-          "probability": 66.4,
+          "probability": 74.2,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 72.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 62.13,
+      "contextScore": 62.86,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -596,201 +227,130 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 33.7,
-          "draw": 27.1,
-          "away": 39.3
+          "home": 25.8,
+          "draw": 28,
+          "away": 46.2
         },
         "goals": {
-          "over15": 77.7,
-          "over25": 55.8,
-          "over35": 35
+          "over15": 70.7,
+          "over25": 46.1,
+          "over35": 27.6
         },
         "btts": {
-          "yes": 59.9
+          "yes": 50.9
         },
         "corners": {
-          "over85": 63.2,
-          "over95": 51.5,
-          "over105": 40.1
+          "over85": 60.8,
+          "over95": 49,
+          "over105": 37.4
         }
       },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
+      "oddsStatus": "live",
+      "oddsUpdatedAt": "2026-12-11T19:46:03Z",
       "oddsNextUpdateAt": null,
       "oddsRefreshSeconds": null,
       "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.48,
-        "away": 1.57
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601188,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Bayer 04 Leverkusen",
-      "awayTeam": "Beşiktaş JK",
-      "providerConfidence": 67.34,
-      "providerSignals": [
+      "selections": [
         {
-          "label": "Peste 1.5 goluri",
-          "probability": 86.1,
-          "recommended": false
-        },
-        {
+          "id": "9770-double_chance-1X",
+          "eventId": 212371,
+          "market": "double_chance",
+          "outcome": "1X",
           "label": "1X",
-          "probability": 85.2,
-          "recommended": false
+          "probability": 53.8,
+          "odds": 1.7,
+          "openingOdds": null,
+          "impliedProbability": 58.82,
+          "fairOdds": 1.859,
+          "edge": -5.02,
+          "expectedValue": -8.54,
+          "contextScore": 62.86,
+          "confidence": 46.23,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T19:46:03Z",
+          "oddsNextUpdateAt": null
         },
         {
+          "id": "9770-double_chance-12",
+          "eventId": 212371,
+          "market": "double_chance",
+          "outcome": "12",
           "label": "12",
-          "probability": 82.1,
-          "recommended": false
+          "probability": 72,
+          "odds": 1.28,
+          "openingOdds": null,
+          "impliedProbability": 78.13,
+          "fairOdds": 1.389,
+          "edge": -6.13,
+          "expectedValue": -7.84,
+          "contextScore": 62.86,
+          "confidence": 46.23,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T19:46:03Z",
+          "oddsNextUpdateAt": null
+        },
+        {
+          "id": "9770-double_chance-X2",
+          "eventId": 212371,
+          "market": "double_chance",
+          "outcome": "X2",
+          "label": "X2",
+          "probability": 74.2,
+          "odds": 1.23,
+          "openingOdds": null,
+          "impliedProbability": 81.3,
+          "fairOdds": 1.348,
+          "edge": -7.1,
+          "expectedValue": -8.73,
+          "contextScore": 62.86,
+          "confidence": 46.23,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T19:46:03Z",
+          "oddsNextUpdateAt": null
         }
       ],
-      "providerRecommended": false,
-      "contextScore": 72.72,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 67.3,
-          "draw": 17.9,
-          "away": 14.8
-        },
-        "goals": {
-          "over15": 86.1,
-          "over25": 70.5,
-          "over35": 47.1
-        },
-        "btts": {
-          "yes": 62.4
-        },
-        "corners": {
-          "over85": 62.6,
-          "over95": 50.9,
-          "over105": 39.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
       "expectedGoals": {
-        "home": 1.72,
-        "away": 1.33
+        "home": 1.15,
+        "away": 1.79
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 601248,
-      "startsAt": "2026-12-10T20:00:00Z",
+      "id": 212365,
+      "startsAt": "2026-12-12T05:00:00Z",
       "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Levski Sofia",
-      "awayTeam": "Lillestrøm SK",
-      "providerConfidence": 54.44,
+      "competition": "J1 League",
+      "homeTeam": "Cerezo Osaka",
+      "awayTeam": "Machida Zelvia",
+      "providerConfidence": 48.79,
       "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 79.9,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.4,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 72.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.9,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 54.4,
-          "draw": 25.5,
-          "away": 20
-        },
-        "goals": {
-          "over15": 72.8,
-          "over25": 49.4,
-          "over35": 28.1
-        },
-        "btts": {
-          "yes": 50.6
-        },
-        "corners": {
-          "over85": 58.7,
-          "over95": 46.9,
-          "over105": 35.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.54,
-        "away": 1.05
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601321,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "AGF",
-      "awayTeam": "FC Twente",
-      "providerConfidence": 42.73,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 78,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.7,
-          "recommended": false
-        },
         {
           "label": "X2",
-          "probability": 70,
+          "probability": 75.3,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.5,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 61.87,
+      "contextScore": 64.13,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -803,17 +363,17 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 30,
-          "draw": 27.3,
-          "away": 42.7
+          "home": 24.7,
+          "draw": 26.5,
+          "away": 48.8
         },
         "goals": {
-          "over15": 78,
-          "over25": 56.1,
-          "over35": 35.9
+          "over15": 74.3,
+          "over25": 51.3,
+          "over35": 32.5
         },
         "btts": {
-          "yes": 59.2
+          "yes": 54.4
         },
         "corners": {
           "over85": 57,
@@ -821,1208 +381,80 @@
           "over105": 33.3
         }
       },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
+      "oddsStatus": "live",
+      "oddsUpdatedAt": "2026-12-11T19:46:10Z",
       "oddsNextUpdateAt": null,
       "oddsRefreshSeconds": null,
       "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.27,
-        "away": 1.79
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601378,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "Heart of Midlothian",
-      "awayTeam": "FK Borac Banja Luka",
-      "providerConfidence": 62.64,
-      "providerSignals": [
+      "selections": [
         {
-          "label": "1X",
-          "probability": 83.8,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.1,
-          "recommended": false
-        },
-        {
+          "id": "9769-double_chance-12",
+          "eventId": 212365,
+          "market": "double_chance",
+          "outcome": "12",
           "label": "12",
-          "probability": 78.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 71.31,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 62.6,
-          "draw": 21.2,
-          "away": 16.2
-        },
-        "goals": {
-          "over15": 80.1,
-          "over25": 59.8,
-          "over35": 38.9
-        },
-        "btts": {
-          "yes": 56.1
-        },
-        "corners": {
-          "over85": 62.4,
-          "over95": 50.7,
-          "over105": 39.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.72,
-        "away": 1.47
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601410,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "Sint-Truidense VV",
-      "awayTeam": "AFC Ajax",
-      "providerConfidence": 44.77,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.7,
-          "recommended": false
+          "probability": 73.5,
+          "odds": 1.26,
+          "openingOdds": null,
+          "impliedProbability": 79.37,
+          "fairOdds": 1.361,
+          "edge": -5.87,
+          "expectedValue": -7.39,
+          "contextScore": 64.13,
+          "confidence": 48.79,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T19:46:10Z",
+          "oddsNextUpdateAt": null
         },
         {
-          "label": "12",
-          "probability": 74.3,
-          "recommended": false
-        },
-        {
+          "id": "9769-double_chance-X2",
+          "eventId": 212365,
+          "market": "double_chance",
+          "outcome": "X2",
           "label": "X2",
-          "probability": 70.5,
-          "recommended": false
+          "probability": 75.3,
+          "odds": 1.22,
+          "openingOdds": null,
+          "impliedProbability": 81.97,
+          "fairOdds": 1.328,
+          "edge": -6.67,
+          "expectedValue": -8.13,
+          "contextScore": 64.13,
+          "confidence": 48.79,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T19:46:10Z",
+          "oddsNextUpdateAt": null
         }
       ],
-      "providerRecommended": false,
-      "contextScore": 64.64,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 29.5,
-          "draw": 25.7,
-          "away": 44.8
-        },
-        "goals": {
-          "over15": 80.7,
-          "over25": 60.7,
-          "over35": 40
-        },
-        "btts": {
-          "yes": 63.1
-        },
-        "corners": {
-          "over85": 61,
-          "over95": 49.2,
-          "over105": 37.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.63,
-        "away": 1.59
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601329,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "Brighton & Hove Albion",
-      "awayTeam": "AS Monaco",
-      "providerConfidence": 62.29,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 84.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 78.1,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 67.96,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 62.3,
-          "draw": 21.9,
-          "away": 15.8
-        },
-        "goals": {
-          "over15": 77.2,
-          "over25": 55.4,
-          "over35": 34.4
-        },
-        "btts": {
-          "yes": 51.6
-        },
-        "corners": {
-          "over85": 58.7,
-          "over95": 46.9,
-          "over105": 35.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.03,
-        "away": 0.98
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601353,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Conference League",
-      "homeTeam": "FC Thun",
-      "awayTeam": "KAA Gent",
-      "providerConfidence": 44.96,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 70.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.12,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 30,
-          "draw": 25.1,
-          "away": 45
-        },
-        "goals": {
-          "over15": 80.2,
-          "over25": 59.7,
-          "over35": 38.7
-        },
-        "btts": {
-          "yes": 62.4
-        },
-        "corners": {
-          "over85": 60.7,
-          "over95": 48.9,
-          "over105": 37.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.21,
-        "away": 1.9
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601270,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Olympique Lyonnais",
-      "awayTeam": "Royale Union Saint-Gilloise",
-      "providerConfidence": 40.46,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.1,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.6,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 69.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.55,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 40.5,
-          "draw": 27.5,
-          "away": 32.1
-        },
-        "goals": {
-          "over15": 75.1,
-          "over25": 52.2,
-          "over35": 30.9
-        },
-        "btts": {
-          "yes": 56.7
-        },
-        "corners": {
-          "over85": 59.7,
-          "over95": 47.9,
-          "over105": 36.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.42,
-        "away": 1.31
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601175,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Sunderland",
-      "providerConfidence": 50.87,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 77.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.4,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 72.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.57,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 50.9,
-          "draw": 26.7,
-          "away": 22.5
-        },
-        "goals": {
-          "over15": 72.2,
-          "over25": 48.2,
-          "over35": 28.6
-        },
-        "btts": {
-          "yes": 51.3
-        },
-        "corners": {
-          "over85": 54.1,
-          "over95": 42.4,
-          "over105": 30.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.77,
-        "away": 1.07
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 601288,
-      "startsAt": "2026-12-10T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Europa League",
-      "homeTeam": "Real Sociedad",
-      "awayTeam": "Torreense",
-      "providerConfidence": 82.27,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 93.7,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 88.6,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 87.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 74.67,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 82.3,
-          "draw": 11.4,
-          "away": 6.3
-        },
-        "goals": {
-          "over15": 87.3,
-          "over25": 72.1,
-          "over35": 50.3
-        },
-        "btts": {
-          "yes": 49.4
-        },
-        "corners": {
-          "over85": 69,
-          "over95": 57.6,
-          "over105": 46.9
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.42,
-        "away": 0.95
-      },
-      "mostLikelyScore": "2-0"
-    },
-    {
-      "id": 656724,
-      "startsAt": "2026-12-11T02:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Liga MX Apertura",
-      "homeTeam": "Cruz Azul",
-      "awayTeam": "CD Guadalajara",
-      "providerConfidence": 42.89,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 74.1,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 71.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.61,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 42.9,
-          "draw": 28.7,
-          "away": 28.4
-        },
-        "goals": {
-          "over15": 69.1,
-          "over25": 44.3,
-          "over35": 25.9
-        },
-        "btts": {
-          "yes": 49.5
-        },
-        "corners": {
-          "over85": 65.3,
-          "over95": 53.7,
-          "over105": 42.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.57,
-        "away": 1.22
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 607439,
-      "startsAt": "2026-12-11T08:40:00Z",
-      "sport": "Fotbal",
-      "competition": "A-League Men",
-      "homeTeam": "Adelaide United",
-      "awayTeam": "Macarthur FC",
-      "providerConfidence": 39.47,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 64.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.74,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 39.5,
-          "draw": 25,
-          "away": 35.5
-        },
-        "goals": {
-          "over15": 80.8,
-          "over25": 61.9,
-          "over35": 38.8
-        },
-        "btts": {
-          "yes": 63.4
-        },
-        "corners": {
-          "over85": 60.7,
-          "over95": 49,
-          "over105": 37.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
       "expectedGoals": {
         "home": 1.32,
-        "away": 1.53
+        "away": 1.91
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 607440,
-      "startsAt": "2026-12-11T10:45:00Z",
+      "id": 656672,
+      "startsAt": "2026-12-12T05:00:00Z",
       "sport": "Fotbal",
-      "competition": "A-League Men",
-      "homeTeam": "Perth Glory",
-      "awayTeam": "Melbourne City",
-      "providerConfidence": 43.37,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 69.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 60.86,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 30.6,
-          "draw": 26,
-          "away": 43.4
-        },
-        "goals": {
-          "over15": 76.4,
-          "over25": 54.5,
-          "over35": 31.5
-        },
-        "btts": {
-          "yes": 57.1
-        },
-        "corners": {
-          "over85": 62.2,
-          "over95": 50.5,
-          "over105": 39.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.7,
-        "away": 0.86
-      },
-      "mostLikelyScore": "1-0"
-    },
-    {
-      "id": 654346,
-      "startsAt": "2026-12-11T11:40:00Z",
-      "sport": "Fotbal",
-      "competition": "Saudi Pro League",
-      "homeTeam": "Al-Qadsiah",
-      "awayTeam": "Al-Fateh",
-      "providerConfidence": 77.49,
+      "competition": "K League 1",
+      "homeTeam": "Gwangju FC",
+      "awayTeam": "Seoul E-Land FC",
+      "providerConfidence": 48.45,
       "providerSignals": [
         {
           "label": "1X",
-          "probability": 90.5,
+          "probability": 75.3,
           "recommended": false
         },
         {
           "label": "Peste 1.5 goluri",
-          "probability": 88.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 87,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 71.79,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 77.5,
-          "draw": 13,
-          "away": 9.5
-        },
-        "goals": {
-          "over15": 88.4,
-          "over25": 75.6,
-          "over35": 54.2
-        },
-        "btts": {
-          "yes": 58.5
-        },
-        "corners": {
-          "over85": 73,
-          "over95": 62,
-          "over105": 52
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.56,
-        "away": 0.87
-      },
-      "mostLikelyScore": "2-0"
-    },
-    {
-      "id": 654222,
-      "startsAt": "2026-12-11T14:50:00Z",
-      "sport": "Fotbal",
-      "competition": "Saudi Pro League",
-      "homeTeam": "Al-Kholood",
-      "awayTeam": "Al-Hilal",
-      "providerConfidence": 76.46,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 90.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 86,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 84.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 70.99,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 9.5,
-          "draw": 14.1,
-          "away": 76.5
-        },
-        "goals": {
-          "over15": 84.9,
-          "over25": 68.4,
-          "over35": 47.5
-        },
-        "btts": {
-          "yes": 51.8
-        },
-        "corners": {
-          "over85": 59.8,
-          "over95": 48.1,
-          "over105": 36.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 0.89,
-        "away": 2.67
-      },
-      "mostLikelyScore": "0-2"
-    },
-    {
-      "id": 604655,
-      "startsAt": "2026-12-11T15:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Nigeria Premier Football League",
-      "homeTeam": "Shooting Stars",
-      "awayTeam": "Niger Tornadoes",
-      "providerConfidence": 61.51,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 87.5,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 81.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 68.07,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 61.5,
-          "draw": 26,
-          "away": 12.5
-        },
-        "goals": {
-          "over15": 66.1,
-          "over25": 39.7,
-          "over35": 18.8
-        },
-        "btts": {
-          "yes": 41.5
-        },
-        "corners": {
-          "over85": 58.5,
-          "over95": 46.7,
-          "over105": 35
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.59,
-        "away": 0.65
-      },
-      "mostLikelyScore": "1-0"
-    },
-    {
-      "id": 604272,
-      "startsAt": "2026-12-11T15:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Girabola",
-      "homeTeam": "Interclube Luanda",
-      "awayTeam": "FC Cabinda",
-      "providerConfidence": 57.33,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 84.1,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 81.9,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.24,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 57.3,
-          "draw": 26.8,
-          "away": 15.9
-        },
-        "goals": {
-          "over15": 62.6,
-          "over25": 37.9,
-          "over35": 18.1
-        },
-        "btts": {
-          "yes": 38.1
-        },
-        "corners": {
-          "over85": null,
-          "over95": null,
-          "over105": null
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.53,
-        "away": 0.57
-      },
-      "mostLikelyScore": "1-0"
-    },
-    {
-      "id": 211993,
-      "startsAt": "2026-12-11T17:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Ekstraklasa",
-      "homeTeam": "Wisła Płock",
-      "awayTeam": "Raków Częstochowa",
-      "providerConfidence": 45.93,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 78.7,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.6,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 72.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.21,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 27.7,
-          "draw": 26.4,
-          "away": 45.9
-        },
-        "goals": {
-          "over15": 78.7,
-          "over25": 57.4,
-          "over35": 36.8
-        },
-        "btts": {
-          "yes": 60.1
-        },
-        "corners": {
-          "over85": 58.1,
-          "over95": 46.3,
-          "over105": 34.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.41,
-        "away": 1.68
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 643279,
-      "startsAt": "2026-12-11T17:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Trendyol 1. Lig",
-      "homeTeam": "Antalyaspor",
-      "awayTeam": "Manisa FK",
-      "providerConfidence": 50.45,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 76.4,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 74.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.99,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 50.4,
-          "draw": 26,
-          "away": 23.5
-        },
-        "goals": {
-          "over15": 74.8,
-          "over25": 52,
-          "over35": 31.5
-        },
-        "btts": {
-          "yes": 54.4
-        },
-        "corners": {
-          "over85": 56.1,
-          "over95": 44.4,
-          "over105": 32.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.46,
-        "away": 1.41
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 216081,
-      "startsAt": "2026-12-11T17:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Trendyol Super Lig",
-      "homeTeam": "Çorum FK",
-      "awayTeam": "Amedspor",
-      "providerConfidence": 36.33,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.6,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 67.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 60.98,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 36.3,
-          "draw": 27.3,
-          "away": 36.3
-        },
-        "goals": {
-          "over15": 75.8,
-          "over25": 53.4,
-          "over35": 32.6
-        },
-        "btts": {
-          "yes": 57.9
-        },
-        "corners": {
-          "over85": 59.1,
-          "over95": 47.3,
-          "over105": 35.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.43,
-        "away": 1.5
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 602750,
-      "startsAt": "2026-12-11T17:30:00Z",
-      "sport": "Fotbal",
-      "competition": "2. Bundesliga",
-      "homeTeam": "Arminia Bielefeld",
-      "awayTeam": "1. FC Kaiserslautern",
-      "providerConfidence": 47.09,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 73.4,
+          "probability": 73.1,
           "recommended": false
         },
         {
@@ -2032,7 +464,7 @@
         }
       ],
       "providerRecommended": false,
-      "contextScore": 64.14,
+      "contextScore": 65.87,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -2045,1057 +477,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 47.1,
+          "home": 48.4,
           "draw": 26.9,
-          "away": 26
+          "away": 24.7
         },
         "goals": {
-          "over15": 73.4,
-          "over25": 50.5,
-          "over35": 29.7
+          "over15": 73.1,
+          "over25": 50,
+          "over35": 28.4
         },
         "btts": {
-          "yes": 53.9
+          "yes": 53.2
         },
         "corners": {
-          "over85": 68.4,
-          "over95": 57,
-          "over105": 46.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.59,
-        "away": 1.18
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 602749,
-      "startsAt": "2026-12-11T17:30:00Z",
-      "sport": "Fotbal",
-      "competition": "2. Bundesliga",
-      "homeTeam": "1. FC Magdeburg",
-      "awayTeam": "1. FC Nürnberg",
-      "providerConfidence": 50.22,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 83.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 76.2,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 74,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.41,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 50.2,
-          "draw": 23.8,
-          "away": 26
-        },
-        "goals": {
-          "over15": 83.2,
-          "over25": 64.9,
-          "over35": 44.3
-        },
-        "btts": {
-          "yes": 64.9
-        },
-        "corners": {
-          "over85": 64.8,
-          "over95": 53.2,
-          "over105": 42
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.04,
-        "away": 1.37
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 654347,
-      "startsAt": "2026-12-11T17:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Saudi Pro League",
-      "homeTeam": "Al-Ittihad",
-      "awayTeam": "Al-Ahli",
-      "providerConfidence": 42.72,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 82.3,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.5,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 67.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.98,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 32.8,
-          "draw": 24.5,
-          "away": 42.7
-        },
-        "goals": {
-          "over15": 82.3,
-          "over25": 63.5,
-          "over35": 42.1
-        },
-        "btts": {
-          "yes": 64.9
-        },
-        "corners": {
-          "over85": 61.8,
-          "over95": 50,
-          "over105": 38.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.51,
-        "away": 1.75
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214673,
-      "startsAt": "2026-12-11T18:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Superliga",
-      "homeTeam": "FC Universitatea Cluj",
-      "awayTeam": "CFR 1907 Cluj",
-      "providerConfidence": 62.44,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 84,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 78.3,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 70.06,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 62.4,
-          "draw": 21.6,
-          "away": 15.9
-        },
-        "goals": {
-          "over15": 76.5,
-          "over25": 54.9,
-          "over35": 32.9
-        },
-        "btts": {
-          "yes": 51
-        },
-        "corners": {
-          "over85": 58.6,
-          "over95": 46.8,
-          "over105": 35
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.66,
-        "away": 1.12
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 220933,
-      "startsAt": "2026-12-11T18:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Liga 3",
-      "homeTeam": "CD Mafra",
-      "awayTeam": "Lusitano Ginásio Clube",
-      "providerConfidence": 51.01,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 77.9,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 73.1,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.66,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 51,
-          "draw": 26.9,
-          "away": 22.1
-        },
-        "goals": {
-          "over15": 70.9,
-          "over25": 47.3,
-          "over35": 26.9
-        },
-        "btts": {
-          "yes": 50.5
-        },
-        "corners": {
-          "over85": 65.9,
-          "over95": 54.3,
-          "over105": 43.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.38,
-        "away": 1.19
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 655577,
-      "startsAt": "2026-12-11T18:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Botola Pro",
-      "homeTeam": "Kawkab Athletic Club Marrakech",
-      "awayTeam": "Moghreb Atlético Tetuán",
-      "providerConfidence": 59.15,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 85.6,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 81.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 68.36,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 59.2,
-          "draw": 26.4,
-          "away": 14.5
-        },
-        "goals": {
-          "over15": 62.6,
-          "over25": 37.7,
-          "over35": 18.2
-        },
-        "btts": {
-          "yes": 37.4
-        },
-        "corners": {
-          "over85": 48,
-          "over95": 36.4,
-          "over105": 24.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.31,
-        "away": 0.69
-      },
-      "mostLikelyScore": "1-0"
-    },
-    {
-      "id": 603833,
-      "startsAt": "2026-12-11T18:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Austrian Bundesliga",
-      "homeTeam": "SC Austria Lustenau",
-      "awayTeam": "TSV Hartberg",
-      "providerConfidence": 44.39,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.1,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 70.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.16,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 29.7,
-          "draw": 25.9,
-          "away": 44.4
-        },
-        "goals": {
-          "over15": 79.8,
-          "over25": 59.1,
-          "over35": 38.8
-        },
-        "btts": {
-          "yes": 61.8
-        },
-        "corners": {
-          "over85": 72.5,
-          "over95": 61.5,
-          "over105": 51.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.41,
-        "away": 1.78
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 649558,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "Vitesse",
-      "awayTeam": "Helmond Sport",
-      "providerConfidence": 49.83,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.8,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 74,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.17,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 49.8,
-          "draw": 24.2,
-          "away": 26
-        },
-        "goals": {
-          "over15": 80.5,
-          "over25": 60.5,
-          "over35": 39.6
-        },
-        "btts": {
-          "yes": 61
-        },
-        "corners": {
-          "over85": 70.1,
-          "over95": 58.8,
-          "over105": 48.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.73,
-        "away": 1.54
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 649553,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "Jong AZ Alkmaar",
-      "awayTeam": "NAC Breda",
-      "providerConfidence": 61.43,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 85.6,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 81.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 80.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 71.16,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 18.8,
-          "draw": 19.8,
-          "away": 61.4
-        },
-        "goals": {
-          "over15": 85.6,
-          "over25": 69.3,
-          "over35": 48
-        },
-        "btts": {
-          "yes": 64.2
-        },
-        "corners": {
-          "over85": 69.1,
-          "over95": 57.7,
-          "over105": 47.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.79,
-        "away": 1.63
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 649554,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "Jong Ajax",
-      "awayTeam": "MVV Maastricht",
-      "providerConfidence": 47.97,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 84.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.9,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 72.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.03,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 48,
-          "draw": 24.2,
-          "away": 27.9
-        },
-        "goals": {
-          "over15": 84.2,
-          "over25": 66.4,
-          "over35": 45.8
-        },
-        "btts": {
-          "yes": 66.2
-        },
-        "corners": {
-          "over85": 69,
-          "over95": 57.6,
-          "over105": 47
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.11,
-        "away": 1.33
-      },
-      "mostLikelyScore": "2-1"
-    },
-    {
-      "id": 649556,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "Roda JC Kerkrade",
-      "awayTeam": "FC Den Bosch",
-      "providerConfidence": 49.6,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 83.3,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 76.1,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 73.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.27,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 49.6,
-          "draw": 23.9,
-          "away": 26.5
-        },
-        "goals": {
-          "over15": 83.3,
-          "over25": 65.1,
-          "over35": 43.1
-        },
-        "btts": {
-          "yes": 65.1
-        },
-        "corners": {
-          "over85": 71.9,
-          "over95": 60.8,
-          "over105": 50.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.74,
-        "away": 1.35
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 649557,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "TOP Oss",
-      "awayTeam": "FC Eindhoven",
-      "providerConfidence": 42.02,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 68,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 60.97,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 42,
-          "draw": 26,
-          "away": 32
-        },
-        "goals": {
-          "over15": 79,
-          "over25": 58.4,
-          "over35": 36.7
-        },
-        "btts": {
-          "yes": 61.2
-        },
-        "corners": {
-          "over85": 69.5,
-          "over95": 58.2,
-          "over105": 47.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.82,
-        "away": 1.15
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 649550,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "De Graafschap",
-      "awayTeam": "FC Dordrecht",
-      "providerConfidence": 60.56,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 82.7,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 81.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 79.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 69.12,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 60.6,
-          "draw": 21,
-          "away": 18.5
-        },
-        "goals": {
-          "over15": 82.7,
-          "over25": 64,
-          "over35": 42.8
-        },
-        "btts": {
-          "yes": 60.5
-        },
-        "corners": {
-          "over85": 68.4,
-          "over95": 57,
-          "over105": 46.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.92,
-        "away": 1.34
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 649551,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "FC Emmen",
-      "awayTeam": "Jong PSV Eindhoven",
-      "providerConfidence": 49.27,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 86.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.8,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 71.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.57,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 49.3,
-          "draw": 22.2,
-          "away": 28.5
-        },
-        "goals": {
-          "over15": 86.6,
-          "over25": 71.2,
-          "over35": 50.4
-        },
-        "btts": {
-          "yes": 69.4
-        },
-        "corners": {
-          "over85": 72.9,
-          "over95": 61.9,
-          "over105": 51.9
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.9,
-        "away": 1.62
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 580604,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Ligue 2",
-      "homeTeam": "US Boulogne Côte-d'Opale",
-      "awayTeam": "Rodez AF",
-      "providerConfidence": 41.64,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.9,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 69.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.37,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 41.6,
-          "draw": 28,
-          "away": 30.3
-        },
-        "goals": {
-          "over15": 74,
-          "over25": 50.5,
-          "over35": 30.1
-        },
-        "btts": {
-          "yes": 55.6
-        },
-        "corners": {
-          "over85": 61.7,
-          "over95": 49.9,
-          "over105": 38.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.37,
-        "away": 1.4
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 580603,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Ligue 2",
-      "homeTeam": "Stade Lavallois",
-      "awayTeam": "USL Dunkerque",
-      "providerConfidence": 40.94,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.1,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 67.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.39,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 40.9,
-          "draw": 26.9,
-          "away": 32.2
-        },
-        "goals": {
-          "over15": 77,
-          "over25": 55.2,
-          "over35": 33.9
-        },
-        "btts": {
-          "yes": 59
-        },
-        "corners": {
-          "over85": 57.4,
-          "over95": 45.6,
-          "over105": 33.8
+          "over85": 53.6,
+          "over95": 41.8,
+          "over105": 29.8
         }
       },
       "oddsStatus": "pending",
@@ -3106,313 +503,37 @@
       "selections": [],
       "expectedGoals": {
         "home": 1.33,
-        "away": 1.53
+        "away": 1.21
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 603967,
-      "startsAt": "2026-12-11T19:00:00Z",
+      "id": 607442,
+      "startsAt": "2026-12-12T06:00:00Z",
       "sport": "Fotbal",
-      "competition": "Challenger Pro League",
-      "homeTeam": "Royal Excelsior Virton",
-      "awayTeam": "RFC Liège",
-      "providerConfidence": 45.23,
+      "competition": "A-League Men",
+      "homeTeam": "Central Coast Mariners",
+      "awayTeam": "Brisbane Roar",
+      "providerConfidence": 45.68,
       "providerSignals": [
         {
           "label": "Peste 1.5 goluri",
-          "probability": 80.7,
+          "probability": 77.4,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 74.6,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 70.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.16,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 45.2,
-          "draw": 25.4,
-          "away": 29.4
-        },
-        "goals": {
-          "over15": 80.7,
-          "over25": 60.5,
-          "over35": 41.3
-        },
-        "btts": {
-          "yes": 62.4
-        },
-        "corners": {
-          "over85": 60.4,
-          "over95": 48.6,
-          "over105": 37
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.27,
-        "away": 1.31
-      },
-      "mostLikelyScore": "2-1"
-    },
-    {
-      "id": 580599,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Ligue 2",
-      "homeTeam": "Nantes",
-      "awayTeam": "Annecy FC",
-      "providerConfidence": 59.44,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 82.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 76.5,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 70.84,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 59.4,
-          "draw": 23.4,
-          "away": 17.1
-        },
-        "goals": {
-          "over15": 75.6,
-          "over25": 53.1,
-          "over35": 32.3
-        },
-        "btts": {
-          "yes": 51.8
-        },
-        "corners": {
-          "over85": 64,
-          "over95": 52.4,
-          "over105": 41.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.43,
-        "away": 1.4
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 580598,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Ligue 2",
-      "homeTeam": "Nancy",
-      "awayTeam": "Clermont Foot",
-      "providerConfidence": 61.21,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 84.3,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 76.9,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 73.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 69.95,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 61.2,
-          "draw": 23.1,
-          "away": 15.7
-        },
-        "goals": {
-          "over15": 73.8,
-          "over25": 51.2,
-          "over35": 29.7
-        },
-        "btts": {
-          "yes": 49
-        },
-        "corners": {
-          "over85": 57.6,
-          "over95": 45.8,
-          "over105": 34
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.55,
-        "away": 1.11
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 580596,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Ligue 2",
-      "homeTeam": "Guingamp",
-      "awayTeam": "Dijon",
-      "providerConfidence": 42.84,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.5,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 69.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.67,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 42.8,
-          "draw": 26.5,
-          "away": 30.7
-        },
-        "goals": {
-          "over15": 77.2,
-          "over25": 55.6,
-          "over35": 34.4
-        },
-        "btts": {
-          "yes": 59.2
-        },
-        "corners": {
-          "over85": 56,
-          "over95": 44.2,
-          "over105": 32.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.49,
-        "away": 1.41
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 649555,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "Jong FC Utrecht",
-      "awayTeam": "RKC Waalwijk",
-      "providerConfidence": 53.18,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 84.7,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.1,
+          "probability": 74,
           "recommended": false
         },
         {
           "label": "X2",
-          "probability": 76.1,
+          "probability": 71.8,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 67.34,
+      "contextScore": 64.15,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3425,63 +546,108 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 23.9,
-          "draw": 22.9,
-          "away": 53.2
+          "home": 28.3,
+          "draw": 26.1,
+          "away": 45.7
         },
         "goals": {
-          "over15": 84.7,
-          "over25": 67.2,
-          "over35": 46.5
+          "over15": 77.4,
+          "over25": 56.4,
+          "over35": 32.7
         },
         "btts": {
-          "yes": 65.9
+          "yes": 58.9
         },
         "corners": {
-          "over85": 73.9,
-          "over95": 62.9,
-          "over105": 53.1
+          "over85": 57.4,
+          "over95": 45.6,
+          "over105": 33.8
         }
       },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
+      "oddsStatus": "live",
+      "oddsUpdatedAt": "2026-12-11T20:02:48Z",
       "oddsNextUpdateAt": null,
       "oddsRefreshSeconds": null,
       "oddsUpdateReason": null,
-      "selections": [],
+      "selections": [
+        {
+          "id": "9768-over_under_15-over",
+          "eventId": 607442,
+          "market": "over_under_15",
+          "outcome": "over",
+          "label": "Peste 1.5 goluri",
+          "probability": 77.4,
+          "odds": 1.2,
+          "openingOdds": null,
+          "impliedProbability": 83.33,
+          "fairOdds": 1.292,
+          "edge": -5.93,
+          "expectedValue": -7.12,
+          "contextScore": 64.15,
+          "confidence": 45.68,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T20:02:48Z",
+          "oddsNextUpdateAt": null
+        },
+        {
+          "id": "9768-btts-yes",
+          "eventId": 607442,
+          "market": "btts",
+          "outcome": "yes",
+          "label": "Ambele echipe marchează",
+          "probability": 58.9,
+          "odds": 1.55,
+          "openingOdds": null,
+          "impliedProbability": 64.52,
+          "fairOdds": 1.698,
+          "edge": -5.62,
+          "expectedValue": -8.71,
+          "contextScore": 64.15,
+          "confidence": 45.68,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T20:02:48Z",
+          "oddsNextUpdateAt": null
+        }
+      ],
       "expectedGoals": {
-        "home": 1.6,
-        "away": 1.85
+        "home": 1.12,
+        "away": 1.38
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 649552,
-      "startsAt": "2026-12-11T19:00:00Z",
+      "id": 212367,
+      "startsAt": "2026-12-12T07:00:00Z",
       "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "Heracles Almelo",
-      "awayTeam": "FC Volendam",
-      "providerConfidence": 73.18,
+      "competition": "J1 League",
+      "homeTeam": "Gamba Osaka",
+      "awayTeam": "Tokyo Verdy",
+      "providerConfidence": 52.45,
       "providerSignals": [
         {
-          "label": "Peste 1.5 goluri",
-          "probability": 88.9,
-          "recommended": false
-        },
-        {
           "label": "1X",
-          "probability": 88.1,
+          "probability": 78.2,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 85.1,
+          "probability": 74.2,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.5,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 73.3,
+      "contextScore": 65.19,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3494,132 +660,108 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 73.2,
-          "draw": 14.9,
-          "away": 11.9
+          "home": 52.4,
+          "draw": 25.8,
+          "away": 21.8
         },
         "goals": {
-          "over15": 88.9,
-          "over25": 76,
-          "over35": 56
+          "over15": 72.5,
+          "over25": 48.7,
+          "over35": 29.7
         },
         "btts": {
-          "yes": 62.9
+          "yes": 50.7
         },
         "corners": {
-          "over85": 80.2,
-          "over95": 70.3,
-          "over105": 61.9
+          "over85": 61.2,
+          "over95": 49.5,
+          "over105": 37.9
         }
       },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
+      "oddsStatus": "live",
+      "oddsUpdatedAt": "2026-12-11T20:02:48Z",
       "oddsNextUpdateAt": null,
       "oddsRefreshSeconds": null,
       "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.3,
-        "away": 1.44
-      },
-      "mostLikelyScore": "2-1"
-    },
-    {
-      "id": 649549,
-      "startsAt": "2026-12-11T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Eerste Divisie",
-      "homeTeam": "Almere City FC",
-      "awayTeam": "VVV-Venlo",
-      "providerConfidence": 54.01,
-      "providerSignals": [
+      "selections": [
         {
-          "label": "Peste 1.5 goluri",
-          "probability": 86.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.3,
-          "recommended": false
-        },
-        {
+          "id": "9767-double_chance-1X",
+          "eventId": 212367,
+          "market": "double_chance",
+          "outcome": "1X",
           "label": "1X",
-          "probability": 76.7,
-          "recommended": false
+          "probability": 78.2,
+          "odds": 1.2,
+          "openingOdds": null,
+          "impliedProbability": 83.33,
+          "fairOdds": 1.279,
+          "edge": -5.13,
+          "expectedValue": -6.16,
+          "contextScore": 65.19,
+          "confidence": 52.45,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T20:02:48Z",
+          "oddsNextUpdateAt": null
+        },
+        {
+          "id": "9767-double_chance-12",
+          "eventId": 212367,
+          "market": "double_chance",
+          "outcome": "12",
+          "label": "12",
+          "probability": 74.2,
+          "odds": 1.25,
+          "openingOdds": null,
+          "impliedProbability": 80,
+          "fairOdds": 1.348,
+          "edge": -5.8,
+          "expectedValue": -7.25,
+          "contextScore": 65.19,
+          "confidence": 52.45,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-11T20:02:48Z",
+          "oddsNextUpdateAt": null
         }
       ],
-      "providerRecommended": false,
-      "contextScore": 67.44,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 54,
-          "draw": 22.7,
-          "away": 23.3
-        },
-        "goals": {
-          "over15": 86.6,
-          "over25": 69.5,
-          "over35": 48.7
-        },
-        "btts": {
-          "yes": 67.6
-        },
-        "corners": {
-          "over85": 74.9,
-          "over95": 64.1,
-          "over105": 54.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
       "expectedGoals": {
-        "home": 1.92,
-        "away": 1.61
+        "home": 1.86,
+        "away": 1.15
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 603966,
-      "startsAt": "2026-12-11T19:00:00Z",
+      "id": 607443,
+      "startsAt": "2026-12-12T08:40:00Z",
       "sport": "Fotbal",
-      "competition": "Challenger Pro League",
-      "homeTeam": "KAS Eupen",
-      "awayTeam": "KAA Gent Reserve U23",
-      "providerConfidence": 64.08,
+      "competition": "A-League Men",
+      "homeTeam": "Melbourne Victory",
+      "awayTeam": "Newcastle Jets",
+      "providerConfidence": 47.87,
       "providerSignals": [
         {
-          "label": "1X",
-          "probability": 84.4,
-          "recommended": false
-        },
-        {
           "label": "Peste 1.5 goluri",
-          "probability": 82.8,
+          "probability": 81.8,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 79.8,
+          "probability": 76,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 71.9,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 68.51,
+      "contextScore": 62.19,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3632,22 +774,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 64.1,
-          "draw": 20.3,
-          "away": 15.7
+          "home": 47.9,
+          "draw": 24,
+          "away": 28.1
         },
         "goals": {
-          "over15": 82.8,
-          "over25": 64.2,
-          "over35": 43.2
+          "over15": 81.8,
+          "over25": 63,
+          "over35": 40.4
         },
         "btts": {
-          "yes": 58.1
+          "yes": 63.2
         },
         "corners": {
-          "over85": 64,
-          "over95": 52.4,
-          "over105": 41.1
+          "over85": 58,
+          "over95": 46.2,
+          "over105": 34.4
         }
       },
       "oddsStatus": "pending",
@@ -3657,107 +799,38 @@
       "oddsUpdateReason": null,
       "selections": [],
       "expectedGoals": {
-        "home": 2.23,
-        "away": 1.13
+        "home": 1.96,
+        "away": 0.98
       },
-      "mostLikelyScore": "2-1"
+      "mostLikelyScore": "1-1"
     },
     {
-      "id": 213780,
-      "startsAt": "2026-12-11T19:30:00Z",
+      "id": 216074,
+      "startsAt": "2026-12-12T10:30:00Z",
       "sport": "Fotbal",
-      "competition": "Bundesliga",
-      "homeTeam": "Hamburger SV",
-      "awayTeam": "FC Schalke 04",
-      "providerConfidence": 41.1,
+      "competition": "Trendyol Super Lig",
+      "homeTeam": "Erzurumspor FK",
+      "awayTeam": "Kasımpaşa",
+      "providerConfidence": 37.4,
       "providerSignals": [
         {
-          "label": "Peste 1.5 goluri",
-          "probability": 76.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
+          "label": "Sub 3.5 goluri",
           "probability": 73.1,
           "recommended": false
         },
         {
-          "label": "1X",
-          "probability": 68,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.54,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 41.1,
-          "draw": 26.9,
-          "away": 32
-        },
-        "goals": {
-          "over15": 76.8,
-          "over25": 54.4,
-          "over35": 34.5
-        },
-        "btts": {
-          "yes": 58.2
-        },
-        "corners": {
-          "over85": 57,
-          "over95": 45.2,
-          "over105": 33.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.79,
-        "away": 1.36
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 606814,
-      "startsAt": "2026-12-11T19:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Serie C, Girone C",
-      "homeTeam": "FC Crotone",
-      "awayTeam": "Scafatese",
-      "providerConfidence": 42.76,
-      "providerSignals": [
-        {
           "label": "Peste 1.5 goluri",
-          "probability": 73.7,
+          "probability": 71,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 72.3,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 70.6,
+          "probability": 71,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 62.12,
+      "contextScore": 58.99,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3770,22 +843,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 42.8,
-          "draw": 27.8,
-          "away": 29.5
+          "home": 37.4,
+          "draw": 29,
+          "away": 33.6
         },
         "goals": {
-          "over15": 73.7,
-          "over25": 50.5,
-          "over35": 30.7
+          "over15": 71,
+          "over25": 46.4,
+          "over35": 26.9
         },
         "btts": {
-          "yes": 55.1
+          "yes": 52.4
         },
         "corners": {
-          "over85": 57.9,
-          "over95": 46.1,
-          "over105": 34.3
+          "over85": 55,
+          "over95": 43.2,
+          "over105": 31.2
         }
       },
       "oddsStatus": "pending",
@@ -3796,170 +869,32 @@
       "selections": [],
       "expectedGoals": {
         "home": 1.69,
-        "away": 1.23
+        "away": 1.01
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 606815,
-      "startsAt": "2026-12-11T19:30:00Z",
+      "id": 643286,
+      "startsAt": "2026-12-12T10:30:00Z",
       "sport": "Fotbal",
-      "competition": "Serie C, Girone C",
-      "homeTeam": "US Salernitana 1919",
-      "awayTeam": "Audace Cerignola",
-      "providerConfidence": 48.79,
+      "competition": "Trendyol 1. Lig",
+      "homeTeam": "Sivasspor",
+      "awayTeam": "Fatih Karagümrük",
+      "providerConfidence": 46.59,
       "providerSignals": [
         {
+          "label": "X2",
+          "probability": 73.7,
+          "recommended": false
+        },
+        {
           "label": "Peste 1.5 goluri",
-          "probability": 76.5,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 75.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
           "probability": 73.5,
           "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.29,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 48.8,
-          "draw": 26.6,
-          "away": 24.7
-        },
-        "goals": {
-          "over15": 76.5,
-          "over25": 54.8,
-          "over35": 33.1
-        },
-        "btts": {
-          "yes": 57.5
-        },
-        "corners": {
-          "over85": 62.1,
-          "over95": 50.4,
-          "over105": 38.9
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.42,
-        "away": 1.37
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214953,
-      "startsAt": "2026-12-11T19:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Segunda División",
-      "homeTeam": "Almería",
-      "awayTeam": "Albacete Balompié",
-      "providerConfidence": 54.39,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 78.5,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.3,
-          "recommended": false
         },
         {
           "label": "12",
-          "probability": 75.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.64,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 54.4,
-          "draw": 24.1,
-          "away": 21.5
-        },
-        "goals": {
-          "over15": 77.3,
-          "over25": 56,
-          "over35": 35.1
-        },
-        "btts": {
-          "yes": 56
-        },
-        "corners": {
-          "over85": 65.2,
-          "over95": 53.5,
-          "over105": 42.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.91,
-        "away": 1.11
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 211988,
-      "startsAt": "2026-12-11T19:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Ekstraklasa",
-      "homeTeam": "Legia Warszawa",
-      "awayTeam": "Pogoń Szczecin",
-      "providerConfidence": 50.87,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 76.8,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 74.9,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.1,
+          "probability": 73,
           "recommended": false
         }
       ],
@@ -3977,22 +912,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 50.9,
-          "draw": 25.9,
-          "away": 23.2
+          "home": 26.4,
+          "draw": 27.1,
+          "away": 46.6
         },
         "goals": {
-          "over15": 74.9,
-          "over25": 52,
-          "over35": 32
+          "over15": 73.5,
+          "over25": 50.4,
+          "over35": 28.7
         },
         "btts": {
-          "yes": 54.3
+          "yes": 54.2
         },
         "corners": {
-          "over85": 53.9,
-          "over95": 42.1,
-          "over105": 30.1
+          "over85": 54.2,
+          "over95": 42.4,
+          "over105": 30.5
         }
       },
       "oddsStatus": "pending",
@@ -4002,38 +937,38 @@
       "oddsUpdateReason": null,
       "selections": [],
       "expectedGoals": {
-        "home": 1.76,
-        "away": 1.2
+        "home": 1.23,
+        "away": 1.34
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 212837,
-      "startsAt": "2026-12-11T19:45:00Z",
+      "id": 643283,
+      "startsAt": "2026-12-12T10:30:00Z",
       "sport": "Fotbal",
-      "competition": "Pro League",
-      "homeTeam": "KRC Genk",
-      "awayTeam": "Oud-Heverlee Leuven",
-      "providerConfidence": 60.34,
+      "competition": "Trendyol 1. Lig",
+      "homeTeam": "Keçiörengücü",
+      "awayTeam": "Mardin 1969 Spor",
+      "providerConfidence": 47.14,
       "providerSignals": [
         {
           "label": "Peste 1.5 goluri",
-          "probability": 81.7,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 81.6,
+          "probability": 78.5,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 78.7,
+          "probability": 74.5,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 72.5,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 67.26,
+      "contextScore": 62.4,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -4046,22 +981,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 60.3,
-          "draw": 21.3,
-          "away": 18.4
+          "home": 47.1,
+          "draw": 25.4,
+          "away": 27.4
         },
         "goals": {
-          "over15": 81.7,
-          "over25": 62.6,
-          "over35": 39.6
+          "over15": 78.5,
+          "over25": 57.5,
+          "over35": 36.3
         },
         "btts": {
-          "yes": 59
+          "yes": 59.4
         },
         "corners": {
-          "over85": 71.3,
-          "over95": 60.1,
-          "over105": 49.8
+          "over85": 54.3,
+          "over95": 42.5,
+          "over105": 30.6
         }
       },
       "oddsStatus": "pending",
@@ -4071,28 +1006,718 @@
       "oddsUpdateReason": null,
       "selections": [],
       "expectedGoals": {
-        "home": 1.97,
-        "away": 0.95
+        "home": 1.93,
+        "away": 1.08
       },
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 210555,
-      "startsAt": "2026-12-11T19:45:00Z",
+      "id": 375425,
+      "startsAt": "2026-12-12T11:00:00Z",
       "sport": "Fotbal",
-      "competition": "Ligue 1",
-      "homeTeam": "AJ Auxerre",
-      "awayTeam": "Toulouse",
-      "providerConfidence": 50.75,
+      "competition": "Liga Portugal 2",
+      "homeTeam": "Feirense",
+      "awayTeam": "União de Leiria",
+      "providerConfidence": 43.94,
       "providerSignals": [
         {
-          "label": "X2",
-          "probability": 76.4,
+          "label": "Peste 1.5 goluri",
+          "probability": 72.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.2,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 71.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.25,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 28.3,
+          "draw": 27.8,
+          "away": 43.9
+        },
+        "goals": {
+          "over15": 72.8,
+          "over25": 49.6,
+          "over35": 28.1
+        },
+        "btts": {
+          "yes": 54.1
+        },
+        "corners": {
+          "over85": 62.1,
+          "over95": 50.4,
+          "over105": 38.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.1,
+        "away": 1.4
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 602752,
+      "startsAt": "2026-12-12T12:00:00Z",
+      "sport": "Fotbal",
+      "competition": "2. Bundesliga",
+      "homeTeam": "Hertha BSC",
+      "awayTeam": "Darmstadt 98",
+      "providerConfidence": 70.8,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 87.9,
           "recommended": false
         },
         {
           "label": "Peste 1.5 goluri",
-          "probability": 75.8,
+          "probability": 84.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 83,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 72.06,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 70.8,
+          "draw": 17.1,
+          "away": 12.2
+        },
+        "goals": {
+          "over15": 84.7,
+          "over25": 67.2,
+          "over35": 45.1
+        },
+        "btts": {
+          "yes": 56.5
+        },
+        "corners": {
+          "over85": 71.6,
+          "over95": 60.4,
+          "over105": 50.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 2.02,
+        "away": 1.1
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 602751,
+      "startsAt": "2026-12-12T12:00:00Z",
+      "sport": "Fotbal",
+      "competition": "2. Bundesliga",
+      "homeTeam": "Eintracht Braunschweig",
+      "awayTeam": "Karlsruher SC",
+      "providerConfidence": 46.19,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 79.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.6,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 71.6,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.6,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 46.2,
+          "draw": 25.4,
+          "away": 28.4
+        },
+        "goals": {
+          "over15": 79.8,
+          "over25": 59.3,
+          "over35": 38.2
+        },
+        "btts": {
+          "yes": 61.2
+        },
+        "corners": {
+          "over85": 64,
+          "over95": 52.4,
+          "over105": 41.1
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.73,
+        "away": 1.28
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 602753,
+      "startsAt": "2026-12-12T12:00:00Z",
+      "sport": "Fotbal",
+      "competition": "2. Bundesliga",
+      "homeTeam": "Holstein Kiel",
+      "awayTeam": "Hannover 96",
+      "providerConfidence": 37.97,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.4,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 65,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.47,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 38,
+          "draw": 26.7,
+          "away": 35.4
+        },
+        "goals": {
+          "over15": 77.8,
+          "over25": 56.8,
+          "over35": 35
+        },
+        "btts": {
+          "yes": 60
+        },
+        "corners": {
+          "over85": 71,
+          "over95": 59.8,
+          "over105": 49.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.52,
+        "away": 1.4
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224264,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Stevenage",
+      "awayTeam": "Stockport County",
+      "providerConfidence": 52.86,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 78.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.3,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.96,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 21.4,
+          "draw": 25.8,
+          "away": 52.9
+        },
+        "goals": {
+          "over15": 72.8,
+          "over25": 49.8,
+          "over35": 27.3
+        },
+        "btts": {
+          "yes": 51.6
+        },
+        "corners": {
+          "over85": 64.9,
+          "over95": 53.3,
+          "over105": 42.1
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.04,
+        "away": 1.35
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214221,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Queens Park Rangers",
+      "awayTeam": "Watford",
+      "providerConfidence": 61.68,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 83.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 78.2,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 69.19,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 61.7,
+          "draw": 21.9,
+          "away": 16.5
+        },
+        "goals": {
+          "over15": 77.5,
+          "over25": 56.6,
+          "over35": 33.3
+        },
+        "btts": {
+          "yes": 53
+        },
+        "corners": {
+          "over85": 62.7,
+          "over95": 51,
+          "over105": 39.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.66,
+        "away": 0.98
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214676,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Superliga",
+      "homeTeam": "FK Csíkszereda Miercurea Ciuc",
+      "awayTeam": "FC Farul Constanța",
+      "providerConfidence": 48.76,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.8,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 74.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.92,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 25.3,
+          "draw": 25.9,
+          "away": 48.8
+        },
+        "goals": {
+          "over15": 74.8,
+          "over25": 52.3,
+          "over35": 31
+        },
+        "btts": {
+          "yes": 55
+        },
+        "corners": {
+          "over85": 54.4,
+          "over95": 42.6,
+          "over105": 30.7
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.16,
+        "away": 1.55
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214223,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Stoke City",
+      "awayTeam": "West Bromwich Albion",
+      "providerConfidence": 37.57,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 75,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 70.6,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 69.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.26,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 33,
+          "draw": 29.4,
+          "away": 37.6
+        },
+        "goals": {
+          "over15": 69.4,
+          "over25": 45.1,
+          "over35": 25
+        },
+        "btts": {
+          "yes": 51.5
+        },
+        "corners": {
+          "over85": 65,
+          "over95": 53.4,
+          "over105": 42.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.21,
+        "away": 1.34
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214220,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Preston North End",
+      "awayTeam": "Middlesbrough",
+      "providerConfidence": 64.29,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 84.9,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 79.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 79.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 70.64,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 15.1,
+          "draw": 20.6,
+          "away": 64.3
+        },
+        "goals": {
+          "over15": 79.6,
+          "over25": 59.7,
+          "over35": 36.5
+        },
+        "btts": {
+          "yes": 54.4
+        },
+        "corners": {
+          "over85": 68.3,
+          "over95": 56.9,
+          "over105": 46.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.09,
+        "away": 1.68
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224764,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Tranmere Rovers",
+      "awayTeam": "York City",
+      "providerConfidence": 37.02,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 78,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.9,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 64.7,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 58.71,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 36.9,
+          "draw": 26.1,
+          "away": 37
+        },
+        "goals": {
+          "over15": 78,
+          "over25": 56.3,
+          "over35": 35.3
+        },
+        "btts": {
+          "yes": 59.6
+        },
+        "corners": {
+          "over85": 66.2,
+          "over95": 54.6,
+          "over105": 43.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.14,
+        "away": 1.85
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224763,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Chesterfield",
+      "awayTeam": "Grimsby Town",
+      "providerConfidence": 48.71,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 78.6,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 74.3,
           "recommended": false
         },
         {
@@ -4102,7 +1727,7 @@
         }
       ],
       "providerRecommended": false,
-      "contextScore": 67.11,
+      "contextScore": 64.98,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -4115,22 +1740,919 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 23.6,
-          "draw": 25.7,
-          "away": 50.7
+          "home": 48.7,
+          "draw": 25.6,
+          "away": 25.6
         },
         "goals": {
-          "over15": 75.8,
-          "over25": 53.3,
-          "over35": 32.2
+          "over15": 78.6,
+          "over25": 57.4,
+          "over35": 36.4
+        },
+        "btts": {
+          "yes": 59.8
+        },
+        "corners": {
+          "over85": 66.5,
+          "over95": 55,
+          "over105": 44
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.7,
+        "away": 1.33
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224263,
+      "startsAt": "2026-12-12T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Burton Albion",
+      "awayTeam": "Reading",
+      "providerConfidence": 56.91,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 79.9,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 78,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 77,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 69.02,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 20.1,
+          "draw": 23,
+          "away": 56.9
+        },
+        "goals": {
+          "over15": 78,
+          "over25": 56.9,
+          "over35": 34.2
+        },
+        "btts": {
+          "yes": 55.8
+        },
+        "corners": {
+          "over85": 63.6,
+          "over95": 51.9,
+          "over105": 40.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.28,
+        "away": 1.5
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 654223,
+      "startsAt": "2026-12-12T12:40:00Z",
+      "sport": "Fotbal",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Neom SC",
+      "awayTeam": "Al-Taawoun",
+      "providerConfidence": 50.9,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 76.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 73.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.86,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 50.9,
+          "draw": 26,
+          "away": 23.1
+        },
+        "goals": {
+          "over15": 73.2,
+          "over25": 50.1,
+          "over35": 28.9
+        },
+        "btts": {
+          "yes": 52.3
+        },
+        "corners": {
+          "over85": 60,
+          "over95": 48.2,
+          "over105": 36.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.52,
+        "away": 1.14
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 580600,
+      "startsAt": "2026-12-12T13:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 2",
+      "homeTeam": "Pau FC",
+      "awayTeam": "Saint-Étienne",
+      "providerConfidence": 52.62,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 78.1,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.3,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 21.9,
+          "draw": 25.5,
+          "away": 52.6
+        },
+        "goals": {
+          "over15": 75.3,
+          "over25": 52.4,
+          "over35": 32.9
+        },
+        "btts": {
+          "yes": 54.2
+        },
+        "corners": {
+          "over85": 54.9,
+          "over95": 43.1,
+          "over105": 31.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.34,
+        "away": 1.79
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214960,
+      "startsAt": "2026-12-12T13:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Segunda División",
+      "homeTeam": "Leganés",
+      "awayTeam": "AD Ceuta",
+      "providerConfidence": 51.25,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 76.9,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.41,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 51.2,
+          "draw": 25.7,
+          "away": 23.1
+        },
+        "goals": {
+          "over15": 75.4,
+          "over25": 52.5,
+          "over35": 31.6
+        },
+        "btts": {
+          "yes": 54.7
+        },
+        "corners": {
+          "over85": 61.9,
+          "over95": 50.2,
+          "over105": 38.7
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.79,
+        "away": 1.01
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 580601,
+      "startsAt": "2026-12-12T13:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 2",
+      "homeTeam": "Red Star FC",
+      "awayTeam": "Grenoble Foot 38",
+      "providerConfidence": 57.54,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 82.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 75.4,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 73.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 68.41,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 57.5,
+          "draw": 24.6,
+          "away": 17.9
+        },
+        "goals": {
+          "over15": 73.3,
+          "over25": 50.2,
+          "over35": 29.1
+        },
+        "btts": {
+          "yes": 50
+        },
+        "corners": {
+          "over85": 62.1,
+          "over95": 50.4,
+          "over105": 38.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.55,
+        "away": 1.11
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 643284,
+      "startsAt": "2026-12-12T13:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Trendyol 1. Lig",
+      "homeTeam": "Pendikspor",
+      "awayTeam": "Muğlaspor",
+      "providerConfidence": 42.3,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 73.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 70.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 60.97,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 42.3,
+          "draw": 28,
+          "away": 29.7
+        },
+        "goals": {
+          "over15": 73.3,
+          "over25": 50.1,
+          "over35": 30.1
+        },
+        "btts": {
+          "yes": 54.6
+        },
+        "corners": {
+          "over85": 55.6,
+          "over95": 43.8,
+          "over105": 31.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.8,
+        "away": 1.1
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 216073,
+      "startsAt": "2026-12-12T13:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Trendyol Super Lig",
+      "homeTeam": "Alanyaspor",
+      "awayTeam": "Samsunspor",
+      "providerConfidence": 39.82,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.5,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.4,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 69.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.8,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 39.8,
+          "draw": 27.6,
+          "away": 32.6
+        },
+        "goals": {
+          "over15": 74.5,
+          "over25": 51.3,
+          "over35": 30.2
+        },
+        "btts": {
+          "yes": 56
+        },
+        "corners": {
+          "over85": 56.9,
+          "over95": 45.1,
+          "over105": 33.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.47,
+        "away": 1.24
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 656565,
+      "startsAt": "2026-12-12T13:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Tunisian Ligue Professionnelle 1",
+      "homeTeam": "Club Africain",
+      "awayTeam": "JS Omrane",
+      "providerConfidence": 69.52,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 91,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 79.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 78.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 71.36,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 69.5,
+          "draw": 21.5,
+          "away": 9
+        },
+        "goals": {
+          "over15": 66.1,
+          "over25": 41.9,
+          "over35": 20.3
+        },
+        "btts": {
+          "yes": 32.4
+        },
+        "corners": {
+          "over85": 55,
+          "over95": 43.2,
+          "over105": 31.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.44,
+        "away": 0.48
+      },
+      "mostLikelyScore": "1-0"
+    },
+    {
+      "id": 215674,
+      "startsAt": "2026-12-12T13:00:00Z",
+      "sport": "Fotbal",
+      "competition": "La Liga",
+      "homeTeam": "Levante UD",
+      "awayTeam": "Deportivo Alavés",
+      "providerConfidence": 37.24,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 73.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.6,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 69.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.52,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 34.4,
+          "draw": 28.4,
+          "away": 37.2
+        },
+        "goals": {
+          "over15": 73.9,
+          "over25": 50,
+          "over35": 30.2
         },
         "btts": {
           "yes": 55.6
         },
         "corners": {
-          "over85": 60.9,
-          "over95": 49.1,
-          "over105": 37.5
+          "over85": 62.2,
+          "over95": 50.5,
+          "over105": 39
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.45,
+        "away": 1.48
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607198,
+      "startsAt": "2026-12-12T13:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie C, Girone B",
+      "homeTeam": "Pineto",
+      "awayTeam": "Torres",
+      "providerConfidence": 41.32,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 75.1,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 71.7,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 69.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.15,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 41.3,
+          "draw": 30.4,
+          "away": 28.2
+        },
+        "goals": {
+          "over15": 69.5,
+          "over25": 45.1,
+          "over35": 24.9
+        },
+        "btts": {
+          "yes": 51.6
+        },
+        "corners": {
+          "over85": 58.8,
+          "over95": 47,
+          "over105": 35.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.23,
+        "away": 1.18
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 606817,
+      "startsAt": "2026-12-12T13:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie C, Girone C",
+      "homeTeam": "Cavese",
+      "awayTeam": "Inter U23",
+      "providerConfidence": 48.07,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.1,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 74,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.43,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 48.1,
+          "draw": 25.9,
+          "away": 26
+        },
+        "goals": {
+          "over15": 76.1,
+          "over25": 52.5,
+          "over35": 29.9
+        },
+        "btts": {
+          "yes": 51
+        },
+        "corners": {
+          "over85": 55.5,
+          "over95": 43.7,
+          "over105": 31.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.62,
+        "away": 1.18
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 606432,
+      "startsAt": "2026-12-12T13:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie C, Girone A",
+      "homeTeam": "Lumezzane",
+      "awayTeam": "Treviso",
+      "providerConfidence": 41.17,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 72.8,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 71.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 70.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.05,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 29.6,
+          "draw": 29.3,
+          "away": 41.2
+        },
+        "goals": {
+          "over15": 71.3,
+          "over25": 47.4,
+          "over35": 27.2
+        },
+        "btts": {
+          "yes": 53.1
+        },
+        "corners": {
+          "over85": 57.1,
+          "over95": 45.3,
+          "over105": 33.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.14,
+        "away": 1.45
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 606816,
+      "startsAt": "2026-12-12T13:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie C, Girone C",
+      "homeTeam": "AZ Picerno",
+      "awayTeam": "Casertana",
+      "providerConfidence": 39.07,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.2,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 71.5,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.13,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 32,
+          "draw": 28.9,
+          "away": 39.1
+        },
+        "goals": {
+          "over15": 72.2,
+          "over25": 48.5,
+          "over35": 28.5
+        },
+        "btts": {
+          "yes": 54.2
+        },
+        "corners": {
+          "over85": 60.1,
+          "over95": 48.3,
+          "over105": 36.7
         }
       },
       "oddsStatus": "pending",
@@ -4141,7 +2663,1732 @@
       "selections": [],
       "expectedGoals": {
         "home": 1.4,
-        "away": 1.45
+        "away": 1.33
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607197,
+      "startsAt": "2026-12-12T13:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie C, Girone B",
+      "homeTeam": "Forlì",
+      "awayTeam": "Perugia",
+      "providerConfidence": 36.97,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.1,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 71.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.53,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 34.4,
+          "draw": 28.6,
+          "away": 37
+        },
+        "goals": {
+          "over15": 72.1,
+          "over25": 48.6,
+          "over35": 28.1
+        },
+        "btts": {
+          "yes": 54.1
+        },
+        "corners": {
+          "over85": 66.2,
+          "over95": 54.6,
+          "over105": 43.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.31,
+        "away": 1.31
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607196,
+      "startsAt": "2026-12-12T13:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie C, Girone B",
+      "homeTeam": "Atalanta U23",
+      "awayTeam": "Pianese",
+      "providerConfidence": 44.97,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.6,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 72.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.97,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 45,
+          "draw": 27.9,
+          "away": 27.1
+        },
+        "goals": {
+          "over15": 74.6,
+          "over25": 52.1,
+          "over35": 31
+        },
+        "btts": {
+          "yes": 56
+        },
+        "corners": {
+          "over85": 65.1,
+          "over95": 53.5,
+          "over105": 42.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.46,
+        "away": 1.23
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607685,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "AS Cannes",
+      "awayTeam": "Bourg-en-Bresse",
+      "providerConfidence": 62.68,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 85.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 77.3,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 72.7,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 67.09,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 62.7,
+          "draw": 22.7,
+          "away": 14.6
+        },
+        "goals": {
+          "over15": 71.9,
+          "over25": 48.9,
+          "over35": 27.3
+        },
+        "btts": {
+          "yes": 44.7
+        },
+        "corners": {
+          "over85": 58,
+          "over95": 46.2,
+          "over105": 34.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.9,
+        "away": 0.59
+      },
+      "mostLikelyScore": "1-0"
+    },
+    {
+      "id": 607693,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "VFC La Roche-sur-Yon",
+      "awayTeam": "FC Fleury",
+      "providerConfidence": 43.53,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.7,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 70.7,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 60.8,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 43.5,
+          "draw": 27.2,
+          "away": 29.2
+        },
+        "goals": {
+          "over15": 75.7,
+          "over25": 53.6,
+          "over35": 32.3
+        },
+        "btts": {
+          "yes": 56.9
+        },
+        "corners": {
+          "over85": 59.8,
+          "over95": 48,
+          "over105": 36.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.83,
+        "away": 0.96
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607690,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "Le Puy-en-Velay",
+      "awayTeam": "FC Rouen",
+      "providerConfidence": 34.5,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 74.5,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 70.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 67.6,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 58.89,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 33.1,
+          "draw": 32.4,
+          "away": 34.5
+        },
+        "goals": {
+          "over15": 70.4,
+          "over25": 46.1,
+          "over35": 25.5
+        },
+        "btts": {
+          "yes": 53.5
+        },
+        "corners": {
+          "over85": 56.9,
+          "over95": 45.1,
+          "over105": 33.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.36,
+        "away": 0.96
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607688,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "FC Versailles 78",
+      "awayTeam": "US Concarneau",
+      "providerConfidence": 48.63,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 75.8,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 73,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.98,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 48.6,
+          "draw": 27.2,
+          "away": 24.2
+        },
+        "goals": {
+          "over15": 71.5,
+          "over25": 47.8,
+          "over35": 27
+        },
+        "btts": {
+          "yes": 51.2
+        },
+        "corners": {
+          "over85": 53.3,
+          "over95": 41.5,
+          "over105": 29.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.58,
+        "away": 0.97
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607687,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "SC Bastia",
+      "awayTeam": "Valenciennes",
+      "providerConfidence": 37.66,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 72.6,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 71.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 60.46,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 37.7,
+          "draw": 28.8,
+          "away": 33.6
+        },
+        "goals": {
+          "over15": 71.7,
+          "over25": 48,
+          "over35": 27.4
+        },
+        "btts": {
+          "yes": 53.6
+        },
+        "corners": {
+          "over85": 59.5,
+          "over95": 47.7,
+          "over105": 36
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.45,
+        "away": 1.11
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607691,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "Quevilly - Rouen Métropole",
+      "awayTeam": "Aubagne FC",
+      "providerConfidence": 46.25,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 77.2,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 74.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.1,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 46.2,
+          "draw": 28.6,
+          "away": 25.1
+        },
+        "goals": {
+          "over15": 67.5,
+          "over25": 43,
+          "over35": 22.8
+        },
+        "btts": {
+          "yes": 47.2
+        },
+        "corners": {
+          "over85": 57.8,
+          "over95": 46,
+          "over105": 34.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.69,
+        "away": 0.61
+      },
+      "mostLikelyScore": "1-0"
+    },
+    {
+      "id": 211992,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ekstraklasa",
+      "homeTeam": "Wieczysta Kraków",
+      "awayTeam": "Radomiak Radom",
+      "providerConfidence": 50.96,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 83.2,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 76.3,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 74.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 51,
+          "draw": 23.8,
+          "away": 25.3
+        },
+        "goals": {
+          "over15": 83.2,
+          "over25": 64.9,
+          "over35": 43.5
+        },
+        "btts": {
+          "yes": 64.6
+        },
+        "corners": {
+          "over85": 68.6,
+          "over95": 57.2,
+          "over105": 46.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.81,
+        "away": 1.46
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607689,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "FC Villefranche Beaujolais",
+      "awayTeam": "Thionville Lusitanos",
+      "providerConfidence": 37.92,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.1,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 69.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.05,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 37.9,
+          "draw": 27.9,
+          "away": 34.2
+        },
+        "goals": {
+          "over15": 74.3,
+          "over25": 51.5,
+          "over35": 30.6
+        },
+        "btts": {
+          "yes": 56.4
+        },
+        "corners": {
+          "over85": 60,
+          "over95": 48.2,
+          "over105": 36.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.27,
+        "away": 1.49
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607686,
+      "startsAt": "2026-12-12T13:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Ligue 3",
+      "homeTeam": "Amiens SC",
+      "awayTeam": "Paris 13 Atletico",
+      "providerConfidence": 50.96,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 78.7,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 77.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.84,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 51,
+          "draw": 27.7,
+          "away": 21.4
+        },
+        "goals": {
+          "over15": 66.6,
+          "over25": 41.9,
+          "over35": 22.2
+        },
+        "btts": {
+          "yes": 45.2
+        },
+        "corners": {
+          "over85": 58.4,
+          "over95": 46.6,
+          "over105": 34.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.36,
+        "away": 0.97
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 375428,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Liga Portugal 2",
+      "homeTeam": "Penafiel",
+      "awayTeam": "Leixões SC",
+      "providerConfidence": 36.76,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 73.2,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.6,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 70.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 59.6,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 36.8,
+          "draw": 28.5,
+          "away": 34.8
+        },
+        "goals": {
+          "over15": 73.2,
+          "over25": 50,
+          "over35": 29.8
+        },
+        "btts": {
+          "yes": 55.1
+        },
+        "corners": {
+          "over85": 57.3,
+          "over95": 45.5,
+          "over105": 33.7
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.61,
+        "away": 1.15
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 604275,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Girabola",
+      "homeTeam": "Recreativo do Libolo",
+      "awayTeam": "Kabuscorp SCP",
+      "providerConfidence": 45.51,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 82,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 76.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 69.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.51,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 45.5,
+          "draw": 30.8,
+          "away": 23.7
+        },
+        "goals": {
+          "over15": 65.3,
+          "over25": 38.8,
+          "over35": 18
+        },
+        "btts": {
+          "yes": 45.3
+        },
+        "corners": {
+          "over85": 28.7,
+          "over95": 19.2,
+          "over105": 9.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.3,
+        "away": 0.9
+      },
+      "mostLikelyScore": "1-0"
+    },
+    {
+      "id": 605338,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Czech First League",
+      "homeTeam": "Mladá Boleslav",
+      "awayTeam": "FK Pardubice",
+      "providerConfidence": 43.01,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 78.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.2,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 68.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.94,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 43,
+          "draw": 25.8,
+          "away": 31.2
+        },
+        "goals": {
+          "over15": 78.4,
+          "over25": 57.6,
+          "over35": 35.3
+        },
+        "btts": {
+          "yes": 60.2
+        },
+        "corners": {
+          "over85": 65,
+          "over95": 53.3,
+          "over105": 42.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.55,
+        "away": 1.27
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 605763,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie B",
+      "homeTeam": "Mantova",
+      "awayTeam": "Benevento",
+      "providerConfidence": 43.65,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.1,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 71.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.85,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 43.6,
+          "draw": 27.8,
+          "away": 28.5
+        },
+        "goals": {
+          "over15": 75.7,
+          "over25": 52.7,
+          "over35": 32.5
+        },
+        "btts": {
+          "yes": 57.3
+        },
+        "corners": {
+          "over85": 60.5,
+          "over95": 48.8,
+          "over105": 37.1
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.41,
+        "away": 1.53
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 210198,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie A",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Venezia",
+      "providerConfidence": 36.66,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 72.3,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 71.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 70.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 59.52,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 33.5,
+          "draw": 29.8,
+          "away": 36.7
+        },
+        "goals": {
+          "over15": 71.4,
+          "over25": 46.6,
+          "over35": 27.7
+        },
+        "btts": {
+          "yes": 53.1
+        },
+        "corners": {
+          "over85": 62.2,
+          "over95": 50.4,
+          "over105": 39
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.21,
+        "away": 1.68
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 605765,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie B",
+      "homeTeam": "Pisa",
+      "awayTeam": "Ascoli",
+      "providerConfidence": 50.43,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 76.5,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.38,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 50.4,
+          "draw": 26.1,
+          "away": 23.4
+        },
+        "goals": {
+          "over15": 76.1,
+          "over25": 53.5,
+          "over35": 32.6
+        },
+        "btts": {
+          "yes": 56.1
+        },
+        "corners": {
+          "over85": 66.8,
+          "over95": 55.2,
+          "over105": 44.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.32,
+        "away": 1.52
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 605339,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Czech First League",
+      "homeTeam": "SK Artis Brno",
+      "awayTeam": "Baník Ostrava",
+      "providerConfidence": 40.27,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.1,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 67.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 60.51,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 40.3,
+          "draw": 27,
+          "away": 32.8
+        },
+        "goals": {
+          "over15": 77.4,
+          "over25": 55.6,
+          "over35": 35.2
+        },
+        "btts": {
+          "yes": 59.4
+        },
+        "corners": {
+          "over85": 59,
+          "over95": 47.2,
+          "over105": 35.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.83,
+        "away": 1.23
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 605762,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Serie B",
+      "homeTeam": "Juve Stabia",
+      "awayTeam": "Padova",
+      "providerConfidence": 47.95,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 75.5,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 72.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.3,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 47.9,
+          "draw": 27.6,
+          "away": 24.5
+        },
+        "goals": {
+          "over15": 72.3,
+          "over25": 48.6,
+          "over35": 27.6
+        },
+        "btts": {
+          "yes": 52.5
+        },
+        "corners": {
+          "over85": 60.8,
+          "over95": 49,
+          "over105": 37.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.51,
+        "away": 1.05
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 220936,
+      "startsAt": "2026-12-12T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Liga 3",
+      "homeTeam": "UD Santarém",
+      "awayTeam": "C.F. Os Belenenses",
+      "providerConfidence": 48.64,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 75.4,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.11,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 24.5,
+          "draw": 26.8,
+          "away": 48.6
+        },
+        "goals": {
+          "over15": 74.6,
+          "over25": 51.4,
+          "over35": 31.5
+        },
+        "btts": {
+          "yes": 54.8
+        },
+        "corners": {
+          "over85": 66.7,
+          "over95": 55.2,
+          "over105": 44.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.13,
+        "away": 1.46
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 654224,
+      "startsAt": "2026-12-12T14:25:00Z",
+      "sport": "Fotbal",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Al-Ettifaq",
+      "awayTeam": "Al-Hazem",
+      "providerConfidence": 49.48,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76.6,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 75.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.22,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 49.5,
+          "draw": 25.6,
+          "away": 24.9
+        },
+        "goals": {
+          "over15": 76.6,
+          "over25": 54.7,
+          "over35": 33.8
+        },
+        "btts": {
+          "yes": 56.6
+        },
+        "corners": {
+          "over85": 63.5,
+          "over95": 51.8,
+          "over105": 40.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.69,
+        "away": 1.3
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 213781,
+      "startsAt": "2026-12-12T14:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Bundesliga",
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "SV 07 Elversberg",
+      "providerConfidence": 40.84,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 82.2,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.7,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 66,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.79,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 40.8,
+          "draw": 25.2,
+          "away": 33.9
+        },
+        "goals": {
+          "over15": 82.2,
+          "over25": 63,
+          "over35": 42.2
+        },
+        "btts": {
+          "yes": 65
+        },
+        "corners": {
+          "over85": 66.9,
+          "over95": 55.4,
+          "over105": 44.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.85,
+        "away": 1.51
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 650058,
+      "startsAt": "2026-12-12T14:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Niké liga",
+      "homeTeam": "AS Trenčín",
+      "awayTeam": "MFK Zemplín Michalovce",
+      "providerConfidence": 42.4,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.5,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 68.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.45,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 42.4,
+          "draw": 26.5,
+          "away": 31.1
+        },
+        "goals": {
+          "over15": 77.6,
+          "over25": 56.4,
+          "over35": 35.5
+        },
+        "btts": {
+          "yes": 59.7
+        },
+        "corners": {
+          "over85": 69.3,
+          "over95": 57.9,
+          "over105": 47.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.67,
+        "away": 1.33
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 650059,
+      "startsAt": "2026-12-12T14:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Niké liga",
+      "homeTeam": "FC Spartak Trnava",
+      "awayTeam": "MFK Ružomberok",
+      "providerConfidence": 55.63,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 79,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 76.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.16,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 55.6,
+          "draw": 23.4,
+          "away": 20.9
+        },
+        "goals": {
+          "over15": 77.6,
+          "over25": 56.8,
+          "over35": 34.9
+        },
+        "btts": {
+          "yes": 55.7
+        },
+        "corners": {
+          "over85": 56.9,
+          "over95": 45.1,
+          "over105": 33.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.97,
+        "away": 0.92
+      },
+      "mostLikelyScore": "2-0"
+    },
+    {
+      "id": 604273,
+      "startsAt": "2026-12-12T14:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Girabola",
+      "homeTeam": "Primeiro de Agosto",
+      "awayTeam": "Sagrada Esperança",
+      "providerConfidence": 53.13,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 81.2,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 80.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 67.47,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 53.1,
+          "draw": 28.1,
+          "away": 18.8
+        },
+        "goals": {
+          "over15": 62.7,
+          "over25": 38.3,
+          "over35": 19.9
+        },
+        "btts": {
+          "yes": 41.2
+        },
+        "corners": {
+          "over85": null,
+          "over95": null,
+          "over105": null
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.25,
+        "away": 1.04
       },
       "mostLikelyScore": "1-1"
     }
