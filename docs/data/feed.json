@@ -1,313 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:50:47.176Z",
-  "status": "partial",
-  "message": "Predicțiile au fost primite, dar nu există cote reale eligibile pentru strategii.",
+  "updatedAt": "2026-12-29T21:00:11.796Z",
+  "status": "ready",
+  "message": "1 selecții reale au trecut validarea pentru intervalul curent.",
   "calls": 5,
   "events": [
     {
-      "id": 214261,
-      "startsAt": "2026-12-29T18:00:00Z",
+      "id": 607457,
+      "startsAt": "2026-12-30T08:40:00Z",
       "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Wrexham",
-      "awayTeam": "Blackburn Rovers",
-      "providerConfidence": 52.95,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 79.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.5,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 73.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.8,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 52.9,
-          "draw": 26.5,
-          "away": 20.6
-        },
-        "goals": {
-          "over15": 71,
-          "over25": 46.9,
-          "over35": 26.9
-        },
-        "btts": {
-          "yes": 49.5
-        },
-        "corners": {
-          "over85": 63.9,
-          "over95": 52.3,
-          "over105": 41
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.63,
-        "away": 1.02
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 375446,
-      "startsAt": "2026-12-29T18:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Liga Portugal 2",
-      "homeTeam": "Penafiel",
-      "awayTeam": "Amarante FC",
-      "providerConfidence": 41.97,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 73.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.5,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 71,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.79,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 42,
-          "draw": 28.5,
-          "away": 29.5
-        },
-        "goals": {
-          "over15": 71,
-          "over25": 47.2,
-          "over35": 26.5
-        },
-        "btts": {
-          "yes": 52.6
-        },
-        "corners": {
-          "over85": 55.1,
-          "over95": 43.3,
-          "over105": 31.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.36,
-        "away": 1.15
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 215610,
-      "startsAt": "2026-12-29T18:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Liga Portugal Betclic",
-      "homeTeam": "Casa Pia",
-      "awayTeam": "Famalicão",
-      "providerConfidence": 37.8,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 74.9,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 70.9,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 70.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 60.88,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 33.1,
-          "draw": 29.1,
-          "away": 37.8
-        },
-        "goals": {
-          "over15": 70.1,
-          "over25": 45.7,
-          "over35": 25.1
-        },
-        "btts": {
-          "yes": 51.6
-        },
-        "corners": {
-          "over85": 64.8,
-          "over95": 53.2,
-          "over105": 42
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.1,
-        "away": 1.35
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 588398,
-      "startsAt": "2026-12-29T19:00:00Z",
-      "sport": "Fotbal",
-      "competition": "National League",
-      "homeTeam": "Forest Green Rovers",
-      "awayTeam": "Solihull Moors",
-      "providerConfidence": 55.01,
+      "competition": "A-League Men",
+      "homeTeam": "Brisbane Roar",
+      "awayTeam": "Perth Glory",
+      "providerConfidence": 49.7,
       "providerSignals": [
         {
           "label": "Peste 1.5 goluri",
-          "probability": 83,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.8,
+          "probability": 75.7,
           "recommended": false
         },
         {
           "label": "1X",
-          "probability": 77.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.38,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 55,
-          "draw": 22.2,
-          "away": 22.8
-        },
-        "goals": {
-          "over15": 83,
-          "over25": 64.6,
-          "over35": 43.6
-        },
-        "btts": {
-          "yes": 62.6
-        },
-        "corners": {
-          "over85": 69.1,
-          "over95": 57.7,
-          "over105": 47.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.16,
-        "away": 1.23
-      },
-      "mostLikelyScore": "2-1"
-    },
-    {
-      "id": 209710,
-      "startsAt": "2026-12-29T19:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Premier League",
-      "homeTeam": "Hull City",
-      "awayTeam": "Leeds United",
-      "providerConfidence": 52.49,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 79.2,
+          "probability": 75,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 73.3,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 72.8,
+          "probability": 74.7,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 67.17,
+      "contextScore": 65.75,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -320,2161 +44,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 20.8,
-          "draw": 26.7,
-          "away": 52.5
+          "home": 49.7,
+          "draw": 25.3,
+          "away": 25
         },
         "goals": {
-          "over15": 71.1,
-          "over25": 46.4,
-          "over35": 27.2
-        },
-        "btts": {
-          "yes": 49.7
-        },
-        "corners": {
-          "over85": 60.9,
-          "over95": 49.1,
-          "over105": 37.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.29,
-        "away": 1.51
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 209714,
-      "startsAt": "2026-12-29T19:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Premier League",
-      "homeTeam": "Tottenham Hotspur",
-      "awayTeam": "Brighton & Hove Albion",
-      "providerConfidence": 41.26,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.1,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 69.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.21,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 30.8,
-          "draw": 28,
-          "away": 41.3
-        },
-        "goals": {
-          "over15": 76,
-          "over25": 53.2,
-          "over35": 31.7
-        },
-        "btts": {
-          "yes": 57.8
-        },
-        "corners": {
-          "over85": 64.8,
-          "over95": 53.1,
-          "over105": 41.9
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.22,
-        "away": 1.5
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224308,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Wycombe Wanderers",
-      "awayTeam": "Stevenage",
-      "providerConfidence": 49.17,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 75.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.4,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 72.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.77,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 49.2,
-          "draw": 26.6,
-          "away": 24.2
-        },
-        "goals": {
-          "over15": 72.4,
-          "over25": 49.1,
-          "over35": 27.4
-        },
-        "btts": {
-          "yes": 52.4
-        },
-        "corners": {
-          "over85": 64.4,
-          "over95": 52.7,
-          "over105": 41.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.46,
-        "away": 0.99
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214259,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Watford",
-      "awayTeam": "Wolverhampton",
-      "providerConfidence": 58.74,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 81.4,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 70.15,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 18.5,
-          "draw": 22.7,
-          "away": 58.7
-        },
-        "goals": {
-          "over15": 77.5,
-          "over25": 56.3,
-          "over35": 33.2
-        },
-        "btts": {
-          "yes": 53.8
-        },
-        "corners": {
-          "over85": 62.5,
-          "over95": 50.7,
-          "over105": 39.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.25,
-        "away": 1.38
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214255,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Millwall",
-      "awayTeam": "Portsmouth",
-      "providerConfidence": 47.93,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 75.6,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 74.1,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.05,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 47.9,
-          "draw": 27.7,
-          "away": 24.3
-        },
-        "goals": {
-          "over15": 70.3,
-          "over25": 46,
-          "over35": 25.9
-        },
-        "btts": {
-          "yes": 50.5
-        },
-        "corners": {
-          "over85": 68.3,
-          "over95": 56.8,
-          "over105": 46.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.56,
-        "away": 1.04
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224301,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Bromley",
-      "awayTeam": "Oxford United",
-      "providerConfidence": 54.97,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 79.2,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 68.81,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 20.8,
-          "draw": 24.2,
-          "away": 55
-        },
-        "goals": {
-          "over15": 76.5,
-          "over25": 54.9,
-          "over35": 32.7
+          "over15": 75.7,
+          "over25": 54,
+          "over35": 29.4
         },
         "btts": {
           "yes": 55.4
         },
         "corners": {
-          "over85": 69.6,
-          "over95": 58.3,
-          "over105": 47.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.39,
-        "away": 1.32
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224799,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Accrington Stanley",
-      "awayTeam": "Rotherham United",
-      "providerConfidence": 46.63,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 73.7,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 73.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.1,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 46.6,
-          "draw": 27.1,
-          "away": 26.3
-        },
-        "goals": {
-          "over15": 73.5,
-          "over25": 49.9,
-          "over35": 29.6
-        },
-        "btts": {
-          "yes": 53.7
-        },
-        "corners": {
-          "over85": 58.4,
-          "over95": 46.6,
-          "over105": 34.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.71,
-        "away": 1.09
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 588399,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "National League",
-      "homeTeam": "Wealdstone",
-      "awayTeam": "Eastleigh",
-      "providerConfidence": 53.37,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79.3,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 77.1,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 76.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.7,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 53.4,
-          "draw": 23.7,
-          "away": 22.9
-        },
-        "goals": {
-          "over15": 79.3,
-          "over25": 58.4,
-          "over35": 37.6
-        },
-        "btts": {
-          "yes": 58.5
-        },
-        "corners": {
-          "over85": 59.6,
-          "over95": 47.8,
-          "over105": 36.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.81,
-        "away": 1.38
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224302,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Cambridge United",
-      "awayTeam": "Doncaster Rovers",
-      "providerConfidence": 45.29,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 73.2,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 72.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.5,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 45.3,
-          "draw": 27.9,
-          "away": 26.8
-        },
-        "goals": {
-          "over15": 71.7,
-          "over25": 48,
-          "over35": 27.4
-        },
-        "btts": {
-          "yes": 52.6
-        },
-        "corners": {
-          "over85": 69.6,
-          "over95": 58.3,
-          "over105": 47.7
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.48,
-        "away": 1.1
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224806,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Port Vale",
-      "awayTeam": "Bristol Rovers",
-      "providerConfidence": 52.1,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 78.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.7,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 73.2,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.64,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 52.1,
-          "draw": 26.4,
-          "away": 21.6
-        },
-        "goals": {
-          "over15": 71.4,
-          "over25": 47.5,
-          "over35": 26.8
-        },
-        "btts": {
-          "yes": 49.9
-        },
-        "corners": {
-          "over85": 58.2,
-          "over95": 46.4,
-          "over105": 34.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.59,
-        "away": 1.03
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224810,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "York City",
-      "awayTeam": "Fleetwood Town",
-      "providerConfidence": 45.4,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76.3,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.7,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 71.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.39,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 45.4,
-          "draw": 26.3,
-          "away": 28.3
-        },
-        "goals": {
-          "over15": 76.3,
-          "over25": 54.3,
-          "over35": 33.1
-        },
-        "btts": {
-          "yes": 57.1
-        },
-        "corners": {
-          "over85": 63.6,
-          "over95": 51.9,
-          "over105": 40.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.92,
-        "away": 1
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224803,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Grimsby Town",
-      "awayTeam": "Oldham Athletic",
-      "providerConfidence": 54.27,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 78.3,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 76.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.87,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 54.3,
-          "draw": 24,
-          "away": 21.8
-        },
-        "goals": {
-          "over15": 77,
-          "over25": 55.4,
-          "over35": 33.2
-        },
-        "btts": {
-          "yes": 55.2
-        },
-        "corners": {
-          "over85": 69.3,
-          "over95": 57.9,
-          "over105": 47.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.64,
-        "away": 1.16
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224805,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Northampton Town",
-      "awayTeam": "Cheltenham Town",
-      "providerConfidence": 46.7,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 73.8,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 73.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.53,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 46.7,
-          "draw": 27.1,
-          "away": 26.2
-        },
-        "goals": {
-          "over15": 73.6,
-          "over25": 50,
-          "over35": 29.1
-        },
-        "btts": {
-          "yes": 54.1
-        },
-        "corners": {
-          "over85": 63.8,
-          "over95": 52.1,
-          "over105": 40.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.33,
-        "away": 1.35
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224800,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Colchester United",
-      "awayTeam": "Crawley Town",
-      "providerConfidence": 48.9,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 75.2,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 74.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.22,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 48.9,
-          "draw": 26.3,
-          "away": 24.8
-        },
-        "goals": {
-          "over15": 74.5,
-          "over25": 51.5,
-          "over35": 29.3
-        },
-        "btts": {
-          "yes": 54.1
-        },
-        "corners": {
-          "over85": 64.6,
-          "over95": 53,
-          "over105": 41.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.56,
-        "away": 0.98
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224809,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Walsall",
-      "awayTeam": "Chesterfield",
-      "providerConfidence": 37.47,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79.1,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.2,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 64.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.22,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 36.7,
-          "draw": 25.8,
-          "away": 37.5
-        },
-        "goals": {
-          "over15": 79.1,
-          "over25": 58.3,
-          "over35": 35.6
-        },
-        "btts": {
-          "yes": 61.5
-        },
-        "corners": {
-          "over85": 65.1,
-          "over95": 53.5,
-          "over105": 42.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.44,
-        "away": 1.31
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214258,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Swansea City",
-      "awayTeam": "Queens Park Rangers",
-      "providerConfidence": 45.82,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.1,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 71.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.6,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 45.8,
-          "draw": 25.9,
-          "away": 28.3
-        },
-        "goals": {
-          "over15": 77.4,
-          "over25": 55.7,
-          "over35": 33.9
-        },
-        "btts": {
-          "yes": 58.8
-        },
-        "corners": {
-          "over85": 63.4,
-          "over95": 51.7,
-          "over105": 40.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.58,
-        "away": 1.17
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214260,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "West Bromwich Albion",
-      "awayTeam": "Preston North End",
-      "providerConfidence": 66.26,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 86.9,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 79.5,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 69.83,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 66.3,
-          "draw": 20.6,
-          "away": 13.2
-        },
-        "goals": {
-          "over15": 75.4,
-          "over25": 53.7,
-          "over35": 31.6
-        },
-        "btts": {
-          "yes": 47.2
-        },
-        "corners": {
-          "over85": 69.9,
-          "over95": 58.6,
-          "over105": 48.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.89,
-        "away": 0.89
-      },
-      "mostLikelyScore": "1-0"
-    },
-    {
-      "id": 214254,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Middlesbrough",
-      "awayTeam": "Bolton Wanderers",
-      "providerConfidence": 68.66,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 86.8,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 83,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 81.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 71.6,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 68.7,
-          "draw": 18.1,
-          "away": 13.2
-        },
-        "goals": {
-          "over15": 83,
-          "over25": 65.1,
-          "over35": 42
-        },
-        "btts": {
-          "yes": 56.2
-        },
-        "corners": {
-          "over85": 66,
-          "over95": 54.4,
-          "over105": 43.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.9,
-        "away": 1.09
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224807,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Rochdale",
-      "awayTeam": "Salford City",
-      "providerConfidence": 48.69,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.7,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 73,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.33,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 27,
-          "draw": 24.3,
-          "away": 48.7
-        },
-        "goals": {
-          "over15": 79.4,
-          "over25": 58.5,
-          "over35": 35.9
-        },
-        "btts": {
-          "yes": 59.6
-        },
-        "corners": {
-          "over85": 63.3,
-          "over95": 51.6,
-          "over105": 40.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.55,
-        "away": 1.27
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214251,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Bristol City",
-      "awayTeam": "Stoke City",
-      "providerConfidence": 40.74,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 73.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.6,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 70.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.59,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 30.9,
-          "draw": 28.4,
-          "away": 40.7
-        },
-        "goals": {
-          "over15": 70.7,
-          "over25": 46.4,
-          "over35": 26.2
-        },
-        "btts": {
-          "yes": 51.9
-        },
-        "corners": {
-          "over85": 67.2,
-          "over95": 55.7,
-          "over105": 44.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.36,
-        "away": 1.23
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214253,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Derby County",
-      "awayTeam": "Sheffield United",
-      "providerConfidence": 42.63,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 72.3,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 72,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.34,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 29,
-          "draw": 28.4,
-          "away": 42.6
-        },
-        "goals": {
-          "over15": 72,
-          "over25": 47.8,
-          "over35": 27.7
-        },
-        "btts": {
-          "yes": 52.8
-        },
-        "corners": {
-          "over85": 63.9,
-          "over95": 52.3,
-          "over105": 41
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.27,
-        "away": 1.41
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214252,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Burnley",
-      "awayTeam": "Lincoln City",
-      "providerConfidence": 42.54,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 73.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.9,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 70.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.99,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 42.5,
-          "draw": 28.1,
-          "away": 29.4
-        },
-        "goals": {
-          "over15": 73.4,
-          "over25": 50,
-          "over35": 29.4
-        },
-        "btts": {
-          "yes": 54.7
-        },
-        "corners": {
-          "over85": 61.9,
-          "over95": 50.2,
-          "over105": 38.7
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.27,
-        "away": 1.49
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214256,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Norwich City",
-      "awayTeam": "Charlton Athletic",
-      "providerConfidence": 61.33,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 82.8,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 78.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 69.2,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 61.3,
-          "draw": 21.5,
-          "away": 17.1
-        },
-        "goals": {
-          "over15": 79.4,
-          "over25": 58.9,
-          "over35": 36.3
-        },
-        "btts": {
-          "yes": 55.5
-        },
-        "corners": {
-          "over85": 63.2,
-          "over95": 51.5,
-          "over105": 40.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.75,
-        "away": 1.11
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224298,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "AFC Wimbledon",
-      "awayTeam": "Luton Town",
-      "providerConfidence": 62.13,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 82.9,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 79.2,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 69.93,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 17.1,
-          "draw": 20.8,
-          "away": 62.1
-        },
-        "goals": {
-          "over15": 79,
-          "over25": 58.7,
-          "over35": 35.6
-        },
-        "btts": {
-          "yes": 54.4
-        },
-        "corners": {
-          "over85": 68.1,
-          "over95": 56.6,
-          "over105": 45.9
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.11,
-        "away": 1.65
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224307,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Wigan Athletic",
-      "awayTeam": "Notts County",
-      "providerConfidence": 40.33,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 71.9,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 70.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 61.9,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 31.6,
-          "draw": 28.1,
-          "away": 40.3
-        },
-        "goals": {
-          "over15": 70.8,
-          "over25": 46.5,
-          "over35": 26
-        },
-        "btts": {
-          "yes": 51.8
-        },
-        "corners": {
-          "over85": 63.2,
-          "over95": 51.5,
-          "over105": 40.1
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.13,
-        "away": 1.39
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224801,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Crewe Alexandra",
-      "awayTeam": "Tranmere Rovers",
-      "providerConfidence": 36.83,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.5,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 67.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 59.71,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 36.8,
-          "draw": 26.5,
-          "away": 36.7
-        },
-        "goals": {
-          "over15": 76.2,
-          "over25": 53.9,
-          "over35": 32.9
-        },
-        "btts": {
-          "yes": 57.9
-        },
-        "corners": {
-          "over85": 63.6,
-          "over95": 51.9,
-          "over105": 40.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.66,
-        "away": 1.22
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224804,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Newport County",
-      "awayTeam": "Shrewsbury Town",
-      "providerConfidence": 48.21,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 75.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.7,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 71.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.37,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 48.2,
-          "draw": 27.3,
-          "away": 24.5
-        },
-        "goals": {
-          "over15": 71.5,
-          "over25": 47.1,
-          "over35": 28.3
-        },
-        "btts": {
-          "yes": 51.4
-        },
-        "corners": {
-          "over85": 55.5,
-          "over95": 43.7,
-          "over105": 31.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.83,
-        "away": 1.11
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224299,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Barnsley",
-      "awayTeam": "Burton Albion",
-      "providerConfidence": 55.87,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.6,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 78.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.4,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 68.15,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 55.9,
-          "draw": 22.6,
-          "away": 21.5
-        },
-        "goals": {
-          "over15": 80.6,
-          "over25": 61,
-          "over35": 38.8
-        },
-        "btts": {
-          "yes": 60.5
-        },
-        "corners": {
-          "over85": 72,
-          "over95": 60.9,
-          "over105": 50.7
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.68,
-        "away": 1.35
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224304,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Plymouth Argyle",
-      "awayTeam": "Milton Keynes Dons",
-      "providerConfidence": 39.7,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 78.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 65.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.27,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 39.7,
-          "draw": 26,
-          "away": 34.3
-        },
-        "goals": {
-          "over15": 78.4,
-          "over25": 57.2,
-          "over35": 36.1
-        },
-        "btts": {
-          "yes": 60.3
-        },
-        "corners": {
-          "over85": 68.2,
-          "over95": 56.8,
-          "over105": 46
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.48,
-        "away": 1.58
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 588390,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "National League",
-      "homeTeam": "Boston United",
-      "awayTeam": "Harrogate Town",
-      "providerConfidence": 50.76,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.1,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 76.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 67.04,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 23.8,
-          "draw": 25.4,
-          "away": 50.8
-        },
-        "goals": {
-          "over15": 77.1,
-          "over25": 54.8,
-          "over35": 35.1
-        },
-        "btts": {
-          "yes": 57
-        },
-        "corners": {
-          "over85": 67.2,
-          "over95": 55.7,
-          "over105": 44.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.6,
-        "away": 1.53
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224306,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Stockport County",
-      "awayTeam": "Huddersfield Town",
-      "providerConfidence": 44.4,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 76.3,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.9,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 71.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.77,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 44.4,
-          "draw": 27.1,
-          "away": 28.5
-        },
-        "goals": {
-          "over15": 76.3,
-          "over25": 53.2,
-          "over35": 32.8
-        },
-        "btts": {
-          "yes": 57
-        },
-        "corners": {
-          "over85": 64.5,
-          "over95": 52.8,
-          "over105": 41.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.65,
-        "away": 1.18
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224305,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Sheffield Wednesday",
-      "awayTeam": "Mansfield Town",
-      "providerConfidence": 41.28,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79.1,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 67.3,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 62.38,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 41.3,
-          "draw": 26,
-          "away": 32.7
-        },
-        "goals": {
-          "over15": 79.1,
-          "over25": 58.5,
-          "over35": 35.6
-        },
-        "btts": {
-          "yes": 60.6
-        },
-        "corners": {
-          "over85": 64.9,
-          "over95": 53.3,
-          "over105": 42.1
+          "over85": 65.5,
+          "over95": 53.9,
+          "over105": 42.8
         }
       },
       "oddsStatus": "pending",
@@ -2485,697 +70,7 @@
       "selections": [],
       "expectedGoals": {
         "home": 1.26,
-        "away": 1.5
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224300,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Blackpool",
-      "awayTeam": "Bradford City",
-      "providerConfidence": 46.95,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 73.8,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 73.1,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 72.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 64.72,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 26.2,
-          "draw": 26.9,
-          "away": 46.9
-        },
-        "goals": {
-          "over15": 72.6,
-          "over25": 49.5,
-          "over35": 27.3
-        },
-        "btts": {
-          "yes": 52.8
-        },
-        "corners": {
-          "over85": 72.8,
-          "over95": 61.8,
-          "over105": 51.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.1,
-        "away": 1.35
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224303,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Leyton Orient",
-      "awayTeam": "Leicester City",
-      "providerConfidence": 51.34,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 75.8,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 75.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.96,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 24.5,
-          "draw": 24.2,
-          "away": 51.3
-        },
-        "goals": {
-          "over15": 80.2,
-          "over25": 60.5,
-          "over35": 38.2
-        },
-        "btts": {
-          "yes": 61.5
-        },
-        "corners": {
-          "over85": 67,
-          "over95": 55.5,
-          "over105": 44.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.52,
-        "away": 1.37
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224802,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Gillingham",
-      "awayTeam": "Barnet",
-      "providerConfidence": 46.38,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 72.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 63.4,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 27.6,
-          "draw": 26.1,
-          "away": 46.4
-        },
-        "goals": {
-          "over15": 75.5,
-          "over25": 53.2,
-          "over35": 31.9
-        },
-        "btts": {
-          "yes": 56.4
-        },
-        "corners": {
-          "over85": 65.2,
-          "over95": 53.6,
-          "over105": 42.5
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.15,
-        "away": 1.67
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224808,
-      "startsAt": "2026-12-29T19:45:00Z",
-      "sport": "Fotbal",
-      "competition": "League Two",
-      "homeTeam": "Swindon Town",
-      "awayTeam": "Exeter City",
-      "providerConfidence": 36.18,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 73.3,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 71.9,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 70.9,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 59.96,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 36.2,
-          "draw": 29.1,
-          "away": 34.7
-        },
-        "goals": {
-          "over15": 71.9,
-          "over25": 47.4,
-          "over35": 26.7
-        },
-        "btts": {
-          "yes": 53
-        },
-        "corners": {
-          "over85": 66.5,
-          "over95": 55,
-          "over105": 44
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.42,
-        "away": 1.11
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 224309,
-      "startsAt": "2026-12-29T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "League One",
-      "homeTeam": "Reading",
-      "awayTeam": "Peterborough United",
-      "providerConfidence": 61.8,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 82.7,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 82.3,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 79.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 68.12,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 61.8,
-          "draw": 20.9,
-          "away": 17.3
-        },
-        "goals": {
-          "over15": 82.3,
-          "over25": 63.5,
-          "over35": 41.5
-        },
-        "btts": {
-          "yes": 59.3
-        },
-        "corners": {
-          "over85": 62.5,
-          "over95": 50.8,
-          "over105": 39.3
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 2.05,
-        "away": 1.09
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214250,
-      "startsAt": "2026-12-29T20:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Birmingham City",
-      "awayTeam": "Cardiff City",
-      "providerConfidence": 50.81,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 84.7,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.1,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 73.7,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.38,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 50.8,
-          "draw": 22.9,
-          "away": 26.3
-        },
-        "goals": {
-          "over15": 84.7,
-          "over25": 67.3,
-          "over35": 45.4
-        },
-        "btts": {
-          "yes": 66.8
-        },
-        "corners": {
-          "over85": 67.9,
-          "over95": 56.5,
-          "over105": 45.7
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.8,
-        "away": 1.31
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 214257,
-      "startsAt": "2026-12-29T20:15:00Z",
-      "sport": "Fotbal",
-      "competition": "Championship",
-      "homeTeam": "Southampton",
-      "awayTeam": "West Ham United",
-      "providerConfidence": 37.66,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 80.5,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.6,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 63.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 60.26,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 36.9,
-          "draw": 25.4,
-          "away": 37.7
-        },
-        "goals": {
-          "over15": 80.5,
-          "over25": 60.3,
-          "over35": 38.9
-        },
-        "btts": {
-          "yes": 63
-        },
-        "corners": {
-          "over85": 70.2,
-          "over95": 58.9,
-          "over105": 48.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.72,
-        "away": 1.33
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 209708,
-      "startsAt": "2026-12-29T20:15:00Z",
-      "sport": "Fotbal",
-      "competition": "Premier League",
-      "homeTeam": "Everton",
-      "awayTeam": "Manchester City",
-      "providerConfidence": 59.05,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 81.4,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 79.7,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 77.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 68.64,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 18.7,
-          "draw": 22.3,
-          "away": 59.1
-        },
-        "goals": {
-          "over15": 79.7,
-          "over25": 59.6,
-          "over35": 36.6
-        },
-        "btts": {
-          "yes": 57.3
-        },
-        "corners": {
-          "over85": 63.3,
-          "over95": 51.6,
-          "over105": 40.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.15,
-        "away": 1.69
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 213437,
-      "startsAt": "2026-12-29T20:45:00Z",
-      "sport": "Fotbal",
-      "competition": "Liga Portugal Betclic",
-      "homeTeam": "Benfica",
-      "awayTeam": "Sporting CP",
-      "providerConfidence": 55.77,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 81.7,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 79.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 76.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 67.7,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 55.8,
-          "draw": 23.4,
-          "away": 20.8
-        },
-        "goals": {
-          "over15": 81.7,
-          "over25": 62.2,
-          "over35": 39.6
-        },
-        "btts": {
-          "yes": 60.2
-        },
-        "corners": {
-          "over85": 59,
-          "over95": 47.2,
-          "over105": 35.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.7,
-        "away": 1.27
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 607457,
-      "startsAt": "2026-12-30T08:40:00Z",
-      "sport": "Fotbal",
-      "competition": "A-League Men",
-      "homeTeam": "Brisbane Roar",
-      "awayTeam": "Perth Glory",
-      "providerConfidence": 49.63,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.8,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 75,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.6,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.64,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 49.6,
-          "draw": 25.4,
-          "away": 25
-        },
-        "goals": {
-          "over15": 75.8,
-          "over25": 54.2,
-          "over35": 29.5
-        },
-        "btts": {
-          "yes": 55.8
-        },
-        "corners": {
-          "over85": 65.1,
-          "over95": 53.5,
-          "over105": 42.4
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.27,
-        "away": 0.97
+        "away": 0.98
       },
       "mostLikelyScore": "1-1"
     },
@@ -3186,26 +81,26 @@
       "competition": "Botola Pro",
       "homeTeam": "Wydad Sportive Témara",
       "awayTeam": "Raja Club Athletic",
-      "providerConfidence": 43.74,
+      "providerConfidence": 43,
       "providerSignals": [
         {
           "label": "Sub 3.5 goluri",
-          "probability": 79.8,
+          "probability": 79.3,
           "recommended": false
         },
         {
           "label": "X2",
-          "probability": 75.7,
+          "probability": 73.3,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 67.9,
+          "probability": 69.8,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 63.77,
+      "contextScore": 63.46,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3218,17 +113,17 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 24.2,
-          "draw": 32,
-          "away": 43.7
+          "home": 26.8,
+          "draw": 30.3,
+          "away": 43
         },
         "goals": {
-          "over15": 67.7,
-          "over25": 41.5,
-          "over35": 20.2
+          "over15": 66.3,
+          "over25": 40.6,
+          "over35": 20.7
         },
         "btts": {
-          "yes": 48
+          "yes": 47.3
         },
         "corners": {
           "over85": 50.2,
@@ -3245,144 +140,6 @@
       "expectedGoals": {
         "home": 1.08,
         "away": 1.23
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 657387,
-      "startsAt": "2026-12-30T18:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Botola Pro",
-      "homeTeam": "Wydad Casablanca",
-      "awayTeam": "AS FAR Rabat",
-      "providerConfidence": 35.63,
-      "providerSignals": [
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 76.6,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 68.4,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 67.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 59.52,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 32.8,
-          "draw": 31.5,
-          "away": 35.6
-        },
-        "goals": {
-          "over15": 64.6,
-          "over25": 41.7,
-          "over35": 23.4
-        },
-        "btts": {
-          "yes": 49.2
-        },
-        "corners": {
-          "over85": 51.3,
-          "over95": 39.6,
-          "over105": 27.6
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 0.93,
-        "away": 1.29
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 375443,
-      "startsAt": "2026-12-30T18:00:00Z",
-      "sport": "Fotbal",
-      "competition": "Liga Portugal 2",
-      "homeTeam": "Feirense",
-      "awayTeam": "Tondela",
-      "providerConfidence": 50.14,
-      "providerSignals": [
-        {
-          "label": "X2",
-          "probability": 78,
-          "recommended": false
-        },
-        {
-          "label": "Sub 3.5 goluri",
-          "probability": 77.1,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 72.1,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 66.54,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 22,
-          "draw": 27.9,
-          "away": 50.1
-        },
-        "goals": {
-          "over15": 67.8,
-          "over25": 43.4,
-          "over35": 22.9
-        },
-        "btts": {
-          "yes": 47.3
-        },
-        "corners": {
-          "over85": 63,
-          "over95": 51.3,
-          "over105": 40
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.07,
-        "away": 1.2
       },
       "mostLikelyScore": "1-1"
     },
@@ -3456,32 +213,32 @@
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 209713,
-      "startsAt": "2026-12-30T19:30:00Z",
+      "id": 375443,
+      "startsAt": "2026-12-30T18:00:00Z",
       "sport": "Fotbal",
-      "competition": "Premier League",
-      "homeTeam": "Newcastle United",
-      "awayTeam": "Nottingham Forest",
-      "providerConfidence": 45.06,
+      "competition": "Liga Portugal 2",
+      "homeTeam": "Feirense",
+      "awayTeam": "Tondela",
+      "providerConfidence": 50.12,
       "providerSignals": [
         {
-          "label": "Peste 1.5 goluri",
-          "probability": 75.5,
+          "label": "X2",
+          "probability": 77.9,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 77.1,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 73.1,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 72,
+          "probability": 72.2,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 63.49,
+      "contextScore": 66.53,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3494,21 +251,389 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 45.1,
-          "draw": 26.9,
-          "away": 28
+          "home": 22.1,
+          "draw": 27.8,
+          "away": 50.1
         },
         "goals": {
-          "over15": 75.5,
-          "over25": 52.6,
-          "over35": 31.9
+          "over15": 67.8,
+          "over25": 43.4,
+          "over35": 22.9
         },
         "btts": {
-          "yes": 56.4
+          "yes": 47.3
         },
         "corners": {
-          "over85": 62.5,
-          "over95": 50.8,
+          "over85": 63,
+          "over95": 51.3,
+          "over105": 39.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.07,
+        "away": 1.2
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 657387,
+      "startsAt": "2026-12-30T18:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Botola Pro",
+      "homeTeam": "Wydad Casablanca",
+      "awayTeam": "AS FAR Rabat",
+      "providerConfidence": 36.47,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 77.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 68.3,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 68.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 59.88,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 31.8,
+          "draw": 31.8,
+          "away": 36.5
+        },
+        "goals": {
+          "over15": 64.9,
+          "over25": 40.8,
+          "over35": 22.1
+        },
+        "btts": {
+          "yes": 48.6
+        },
+        "corners": {
+          "over85": 51.2,
+          "over95": 39.5,
+          "over105": 27.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 0.93,
+        "away": 1.29
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 209706,
+      "startsAt": "2026-12-30T19:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Premier League",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Brentford",
+      "providerConfidence": 53.99,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 79.8,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 77.5,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 76.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 68.04,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 22.5,
+          "draw": 23.5,
+          "away": 54
+        },
+        "goals": {
+          "over15": 79.8,
+          "over25": 59.4,
+          "over35": 38.6
+        },
+        "btts": {
+          "yes": 59.4
+        },
+        "corners": {
+          "over85": 58.6,
+          "over95": 46.8,
+          "over105": 35.1
+        }
+      },
+      "oddsStatus": "live",
+      "oddsUpdatedAt": "2026-12-29T20:42:18Z",
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [
+        {
+          "id": "10675-1x2-AWAY",
+          "eventId": 209706,
+          "market": "1x2",
+          "outcome": "AWAY",
+          "label": "Victorie oaspeți",
+          "probability": 54,
+          "odds": 1.69,
+          "openingOdds": null,
+          "impliedProbability": 59.17,
+          "fairOdds": 1.852,
+          "edge": -5.17,
+          "expectedValue": -8.74,
+          "contextScore": 68.04,
+          "confidence": 53.99,
+          "recommendation": "watch",
+          "eligible": false,
+          "movement": null,
+          "bookmaker": "Consens BSD",
+          "oddsUpdatedAt": "2026-12-29T20:42:18Z",
+          "oddsNextUpdateAt": null
+        }
+      ],
+      "expectedGoals": {
+        "home": 1.68,
+        "away": 1.52
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 209712,
+      "startsAt": "2026-12-30T19:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Premier League",
+      "homeTeam": "Manchester United",
+      "awayTeam": "Sunderland",
+      "providerConfidence": 59.95,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 82.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 78,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 69.3,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 60,
+          "draw": 22.1,
+          "away": 18
+        },
+        "goals": {
+          "over15": 77.5,
+          "over25": 56.6,
+          "over35": 34.9
+        },
+        "btts": {
+          "yes": 54.4
+        },
+        "corners": {
+          "over85": 59.6,
+          "over95": 47.8,
+          "over105": 36.1
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.71,
+        "away": 1.24
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 209707,
+      "startsAt": "2026-12-30T19:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Bournemouth",
+      "providerConfidence": 48.04,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 78.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.5,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 73.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.14,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 26.5,
+          "draw": 25.5,
+          "away": 48
+        },
+        "goals": {
+          "over15": 78.4,
+          "over25": 57.2,
+          "over35": 36.1
+        },
+        "btts": {
+          "yes": 59.6
+        },
+        "corners": {
+          "over85": 62,
+          "over95": 50.3,
+          "over105": 38.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.53,
+        "away": 1.52
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 209713,
+      "startsAt": "2026-12-30T19:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Premier League",
+      "homeTeam": "Newcastle United",
+      "awayTeam": "Nottingham Forest",
+      "providerConfidence": 44.99,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.1,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 71.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.46,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 45,
+          "draw": 26.9,
+          "away": 28.1
+        },
+        "goals": {
+          "over15": 75.3,
+          "over25": 52.5,
+          "over35": 31.8
+        },
+        "btts": {
+          "yes": 56.3
+        },
+        "corners": {
+          "over85": 62.6,
+          "over95": 50.9,
           "over105": 39.4
         }
       },
@@ -3525,82 +650,13 @@
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 209707,
-      "startsAt": "2026-12-30T19:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Premier League",
-      "homeTeam": "Crystal Palace",
-      "awayTeam": "Bournemouth",
-      "providerConfidence": 47.29,
-      "providerSignals": [
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 78.4,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 74.5,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 72.8,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 65.78,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 27.2,
-          "draw": 25.5,
-          "away": 47.3
-        },
-        "goals": {
-          "over15": 78.4,
-          "over25": 57.4,
-          "over35": 36.3
-        },
-        "btts": {
-          "yes": 59.7
-        },
-        "corners": {
-          "over85": 62,
-          "over95": 50.3,
-          "over105": 38.8
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.53,
-        "away": 1.51
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
       "id": 209709,
       "startsAt": "2026-12-30T19:30:00Z",
       "sport": "Fotbal",
       "competition": "Premier League",
       "homeTeam": "Fulham",
       "awayTeam": "Arsenal",
-      "providerConfidence": 63.92,
+      "providerConfidence": 63.6,
       "providerSignals": [
         {
           "label": "X2",
@@ -3609,7 +665,7 @@
         },
         {
           "label": "12",
-          "probability": 78.6,
+          "probability": 78.4,
           "recommended": false
         },
         {
@@ -3619,7 +675,7 @@
         }
       ],
       "providerRecommended": false,
-      "contextScore": 70.17,
+      "contextScore": 70.03,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3632,17 +688,17 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 14.7,
-          "draw": 21.3,
-          "away": 63.9
+          "home": 14.8,
+          "draw": 21.6,
+          "away": 63.6
         },
         "goals": {
           "over15": 75.9,
-          "over25": 54.3,
-          "over35": 31.9
+          "over25": 53.2,
+          "over35": 31.6
         },
         "btts": {
-          "yes": 50.4
+          "yes": 50.2
         },
         "corners": {
           "over85": 60,
@@ -3663,32 +719,32 @@
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 209706,
-      "startsAt": "2026-12-30T19:30:00Z",
+      "id": 211226,
+      "startsAt": "2026-12-30T19:45:00Z",
       "sport": "Fotbal",
-      "competition": "Premier League",
-      "homeTeam": "Coventry City",
-      "awayTeam": "Brentford",
-      "providerConfidence": 53.63,
+      "competition": "Scottish Premiership",
+      "homeTeam": "Dundee United",
+      "awayTeam": "Celtic",
+      "providerConfidence": 62.96,
       "providerSignals": [
         {
           "label": "Peste 1.5 goluri",
-          "probability": 79.8,
+          "probability": 85,
           "recommended": false
         },
         {
           "label": "X2",
-          "probability": 77.2,
+          "probability": 82.8,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 76.3,
+          "probability": 80.3,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 67.8,
+      "contextScore": 69.12,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3701,22 +757,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 22.7,
-          "draw": 23.6,
-          "away": 53.6
+          "home": 17.3,
+          "draw": 19.8,
+          "away": 63
         },
         "goals": {
-          "over15": 79.8,
-          "over25": 59.5,
-          "over35": 38.7
+          "over15": 85,
+          "over25": 68.6,
+          "over35": 47.2
         },
         "btts": {
-          "yes": 59.7
+          "yes": 63.2
         },
         "corners": {
-          "over85": 58.6,
-          "over95": 46.8,
-          "over105": 35.1
+          "over85": 76.3,
+          "over95": 65.8,
+          "over105": 56.4
         }
       },
       "oddsStatus": "pending",
@@ -3726,107 +782,38 @@
       "oddsUpdateReason": null,
       "selections": [],
       "expectedGoals": {
-        "home": 1.69,
-        "away": 1.51
+        "home": 1.26,
+        "away": 2.09
       },
-      "mostLikelyScore": "1-1"
+      "mostLikelyScore": "1-2"
     },
     {
-      "id": 209712,
-      "startsAt": "2026-12-30T19:30:00Z",
-      "sport": "Fotbal",
-      "competition": "Premier League",
-      "homeTeam": "Manchester United",
-      "awayTeam": "Sunderland",
-      "providerConfidence": 60.33,
-      "providerSignals": [
-        {
-          "label": "1X",
-          "probability": 82.2,
-          "recommended": false
-        },
-        {
-          "label": "12",
-          "probability": 78.1,
-          "recommended": false
-        },
-        {
-          "label": "Peste 1.5 goluri",
-          "probability": 77.5,
-          "recommended": false
-        }
-      ],
-      "providerRecommended": false,
-      "contextScore": 69.46,
-      "contextSignals": [],
-      "contextMissing": [
-        "Formă echipe",
-        "Confruntări directe",
-        "Lot și line-up",
-        "Antrenori",
-        "Arbitru",
-        "Deplasare",
-        "Condiții meci"
-      ],
-      "modelMarkets": {
-        "matchResult": {
-          "home": 60.3,
-          "draw": 21.9,
-          "away": 17.8
-        },
-        "goals": {
-          "over15": 77.5,
-          "over25": 56.9,
-          "over35": 35
-        },
-        "btts": {
-          "yes": 54.3
-        },
-        "corners": {
-          "over85": 59.6,
-          "over95": 47.8,
-          "over105": 36.2
-        }
-      },
-      "oddsStatus": "pending",
-      "oddsUpdatedAt": null,
-      "oddsNextUpdateAt": null,
-      "oddsRefreshSeconds": null,
-      "oddsUpdateReason": null,
-      "selections": [],
-      "expectedGoals": {
-        "home": 1.71,
-        "away": 1.24
-      },
-      "mostLikelyScore": "1-1"
-    },
-    {
-      "id": 211228,
+      "id": 211230,
       "startsAt": "2026-12-30T19:45:00Z",
       "sport": "Fotbal",
       "competition": "Scottish Premiership",
-      "homeTeam": "Kilmarnock",
-      "awayTeam": "Falkirk FC",
-      "providerConfidence": 45.01,
+      "homeTeam": "St. Johnstone",
+      "awayTeam": "Heart of Midlothian",
+      "providerConfidence": 59.25,
       "providerSignals": [
         {
           "label": "Peste 1.5 goluri",
-          "probability": 78.3,
+          "probability": 81.4,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 80.8,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 74.3,
-          "recommended": false
-        },
-        {
-          "label": "1X",
-          "probability": 70.7,
+          "probability": 78.3,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 64.5,
+      "contextScore": 70.84,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3839,22 +826,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 45,
-          "draw": 25.7,
-          "away": 29.3
+          "home": 19.1,
+          "draw": 21.6,
+          "away": 59.2
         },
         "goals": {
-          "over15": 78.3,
-          "over25": 57.4,
-          "over35": 36.9
+          "over15": 81.4,
+          "over25": 62.5,
+          "over35": 41
         },
         "btts": {
-          "yes": 59.9
+          "yes": 59.2
         },
         "corners": {
-          "over85": 67.5,
-          "over95": 56,
-          "over105": 45.2
+          "over85": 69.7,
+          "over95": 58.4,
+          "over105": 47.8
         }
       },
       "oddsStatus": "pending",
@@ -3864,8 +851,8 @@
       "oddsUpdateReason": null,
       "selections": [],
       "expectedGoals": {
-        "home": 1.52,
-        "away": 1.62
+        "home": 1.59,
+        "away": 1.6
       },
       "mostLikelyScore": "1-1"
     },
@@ -3939,32 +926,32 @@
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 211229,
+      "id": 211228,
       "startsAt": "2026-12-30T19:45:00Z",
       "sport": "Fotbal",
       "competition": "Scottish Premiership",
-      "homeTeam": "Rangers",
-      "awayTeam": "Dundee FC",
-      "providerConfidence": 82.72,
+      "homeTeam": "Kilmarnock",
+      "awayTeam": "Falkirk FC",
+      "providerConfidence": 44.69,
       "providerSignals": [
         {
-          "label": "1X",
-          "probability": 93.8,
+          "label": "Peste 1.5 goluri",
+          "probability": 78.3,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 88.9,
+          "probability": 74.2,
           "recommended": false
         },
         {
-          "label": "Peste 1.5 goluri",
-          "probability": 86.3,
+          "label": "1X",
+          "probability": 70.5,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 74.06,
+      "contextScore": 64.37,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -3977,22 +964,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 82.7,
-          "draw": 11.1,
-          "away": 6.2
+          "home": 44.7,
+          "draw": 25.8,
+          "away": 29.5
         },
         "goals": {
-          "over15": 86.3,
-          "over25": 71.1,
-          "over35": 50
+          "over15": 78.3,
+          "over25": 57.4,
+          "over35": 36.9
         },
         "btts": {
-          "yes": 48.6
+          "yes": 60.1
         },
         "corners": {
-          "over85": 67.3,
-          "over95": 55.8,
-          "over105": 45
+          "over85": 67.5,
+          "over95": 56,
+          "over105": 45.2
         }
       },
       "oddsStatus": "pending",
@@ -4002,10 +989,10 @@
       "oddsUpdateReason": null,
       "selections": [],
       "expectedGoals": {
-        "home": 2.58,
-        "away": 0.91
+        "home": 1.52,
+        "away": 1.62
       },
-      "mostLikelyScore": "2-0"
+      "mostLikelyScore": "1-1"
     },
     {
       "id": 211225,
@@ -4056,7 +1043,7 @@
           "over35": 33.8
         },
         "btts": {
-          "yes": 58.4
+          "yes": 58.5
         },
         "corners": {
           "over85": 66.4,
@@ -4077,32 +1064,32 @@
       "mostLikelyScore": "1-1"
     },
     {
-      "id": 211230,
+      "id": 211229,
       "startsAt": "2026-12-30T19:45:00Z",
       "sport": "Fotbal",
       "competition": "Scottish Premiership",
-      "homeTeam": "St. Johnstone",
-      "awayTeam": "Heart of Midlothian",
-      "providerConfidence": 59.27,
+      "homeTeam": "Rangers",
+      "awayTeam": "Dundee FC",
+      "providerConfidence": 82.82,
       "providerSignals": [
         {
-          "label": "Peste 1.5 goluri",
-          "probability": 81.4,
-          "recommended": false
-        },
-        {
-          "label": "X2",
-          "probability": 81,
+          "label": "1X",
+          "probability": 93.8,
           "recommended": false
         },
         {
           "label": "12",
-          "probability": 78.3,
+          "probability": 89,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 86.1,
           "recommended": false
         }
       ],
       "providerRecommended": false,
-      "contextScore": 70.85,
+      "contextScore": 74.1,
       "contextSignals": [],
       "contextMissing": [
         "Formă echipe",
@@ -4115,22 +1102,22 @@
       ],
       "modelMarkets": {
         "matchResult": {
-          "home": 19,
-          "draw": 21.7,
-          "away": 59.3
+          "home": 82.8,
+          "draw": 11,
+          "away": 6.2
         },
         "goals": {
-          "over15": 81.4,
-          "over25": 62.4,
-          "over35": 40.9
+          "over15": 86.1,
+          "over25": 70.7,
+          "over35": 49.6
         },
         "btts": {
-          "yes": 58.9
+          "yes": 48.2
         },
         "corners": {
-          "over85": 69.7,
-          "over95": 58.4,
-          "over105": 47.8
+          "over85": 67.3,
+          "over95": 55.8,
+          "over105": 44.9
         }
       },
       "oddsStatus": "pending",
@@ -4140,8 +1127,3044 @@
       "oddsUpdateReason": null,
       "selections": [],
       "expectedGoals": {
-        "home": 1.59,
-        "away": 1.6
+        "home": 2.58,
+        "away": 0.91
+      },
+      "mostLikelyScore": "2-0"
+    },
+    {
+      "id": 657388,
+      "startsAt": "2026-12-30T20:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Botola Pro",
+      "homeTeam": "Difaâ Hassani El-Jadidi",
+      "awayTeam": "Maghreb Fes",
+      "providerConfidence": 42.66,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 81.4,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 74.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 68.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.64,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 25.4,
+          "draw": 31.9,
+          "away": 42.7
+        },
+        "goals": {
+          "over15": 60.8,
+          "over25": 36,
+          "over35": 18.6
+        },
+        "btts": {
+          "yes": 43.1
+        },
+        "corners": {
+          "over85": 48.3,
+          "over95": 36.7,
+          "over105": 24.7
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 0.95,
+        "away": 1.27
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 657389,
+      "startsAt": "2026-12-30T20:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Botola Pro",
+      "homeTeam": "RS Berkane",
+      "awayTeam": "Fath Union Sport",
+      "providerConfidence": 47.71,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 85.9,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 80.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 67.6,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.04,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 47.7,
+          "draw": 32.4,
+          "away": 19.9
+        },
+        "goals": {
+          "over15": 60.4,
+          "over25": 33.3,
+          "over35": 14.1
+        },
+        "btts": {
+          "yes": 40.8
+        },
+        "corners": {
+          "over85": 46.5,
+          "over95": 35,
+          "over105": 23.1
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.24,
+        "away": 0.74
+      },
+      "mostLikelyScore": "1-0"
+    },
+    {
+      "id": 209705,
+      "startsAt": "2026-12-30T20:15:00Z",
+      "sport": "Fotbal",
+      "competition": "Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool FC",
+      "providerConfidence": 37.97,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 83.2,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 75.4,
+          "recommended": false
+        },
+        {
+          "label": "Ambele echipe marchează",
+          "probability": 67,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.95,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 37.4,
+          "draw": 24.6,
+          "away": 38
+        },
+        "goals": {
+          "over15": 83.2,
+          "over25": 65.3,
+          "over35": 42.2
+        },
+        "btts": {
+          "yes": 67
+        },
+        "corners": {
+          "over85": 65,
+          "over95": 53.4,
+          "over105": 42.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.49,
+        "away": 1.49
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 209711,
+      "startsAt": "2026-12-30T20:15:00Z",
+      "sport": "Fotbal",
+      "competition": "Premier League",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Chelsea",
+      "providerConfidence": 58.49,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 80.7,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 80,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 77.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 70.25,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 19.3,
+          "draw": 22.2,
+          "away": 58.5
+        },
+        "goals": {
+          "over15": 80,
+          "over25": 60.1,
+          "over35": 39.1
+        },
+        "btts": {
+          "yes": 57.5
+        },
+        "corners": {
+          "over85": 58.3,
+          "over95": 46.5,
+          "over105": 34.7
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.56,
+        "away": 1.64
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 375445,
+      "startsAt": "2026-12-30T20:15:00Z",
+      "sport": "Fotbal",
+      "competition": "Liga Portugal 2",
+      "homeTeam": "Lusitânia Lourosa",
+      "awayTeam": "União de Leiria",
+      "providerConfidence": 39.72,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76.5,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.9,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 67.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.64,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 39.7,
+          "draw": 28.1,
+          "away": 32.2
+        },
+        "goals": {
+          "over15": 76.5,
+          "over25": 54.8,
+          "over35": 33.7
+        },
+        "btts": {
+          "yes": 59.7
+        },
+        "corners": {
+          "over85": 63.4,
+          "over95": 51.7,
+          "over105": 40.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.55,
+        "away": 1.29
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 215611,
+      "startsAt": "2026-12-30T20:15:00Z",
+      "sport": "Fotbal",
+      "competition": "Liga Portugal Betclic",
+      "homeTeam": "Estoril Praia",
+      "awayTeam": "FC Alverca",
+      "providerConfidence": 36.74,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.9,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 69,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 60.59,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 36.7,
+          "draw": 28.1,
+          "away": 35.2
+        },
+        "goals": {
+          "over15": 74.4,
+          "over25": 51.4,
+          "over35": 31
+        },
+        "btts": {
+          "yes": 56.3
+        },
+        "corners": {
+          "over85": 60.3,
+          "over95": 48.5,
+          "over105": 36.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.29,
+        "away": 1.5
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607458,
+      "startsAt": "2026-12-31T08:00:00Z",
+      "sport": "Fotbal",
+      "competition": "A-League Men",
+      "homeTeam": "Central Coast Mariners",
+      "awayTeam": "Melbourne City",
+      "providerConfidence": 55.85,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 79.9,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 76.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 67.54,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 20.2,
+          "draw": 24,
+          "away": 55.9
+        },
+        "goals": {
+          "over15": 76.9,
+          "over25": 55.7,
+          "over35": 32.6
+        },
+        "btts": {
+          "yes": 55.5
+        },
+        "corners": {
+          "over85": 64.2,
+          "over95": 52.6,
+          "over105": 41.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.07,
+        "away": 1.55
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 656542,
+      "startsAt": "2026-12-31T11:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Taça de Portugal",
+      "homeTeam": "Felgueiras",
+      "awayTeam": "CF Estrela Amadora",
+      "providerConfidence": 37.98,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 79.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.5,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 65.7,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.79,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 38,
+          "draw": 25.5,
+          "away": 36.5
+        },
+        "goals": {
+          "over15": 79.1,
+          "over25": 56.9,
+          "over35": 34.3
+        },
+        "btts": {
+          "yes": 58.1
+        },
+        "corners": {
+          "over85": 61.2,
+          "over95": 49.5,
+          "over105": 37.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.52,
+        "away": 1.48
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 654349,
+      "startsAt": "2026-12-31T13:10:00Z",
+      "sport": "Fotbal",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Al-Ettifaq",
+      "awayTeam": "Al-Fayha",
+      "providerConfidence": 48.69,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.7,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 74,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.85,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 48.7,
+          "draw": 25.3,
+          "away": 26
+        },
+        "goals": {
+          "over15": 76,
+          "over25": 54.3,
+          "over35": 33.2
+        },
+        "btts": {
+          "yes": 56.3
+        },
+        "corners": {
+          "over85": 62.5,
+          "over95": 50.8,
+          "over105": 39.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.65,
+        "away": 1.25
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 654234,
+      "startsAt": "2026-12-31T15:10:00Z",
+      "sport": "Fotbal",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Al-Kholood",
+      "awayTeam": "Al-Hazem",
+      "providerConfidence": 46.26,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.5,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.5,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 71.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.75,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 46.3,
+          "draw": 25.5,
+          "away": 28.2
+        },
+        "goals": {
+          "over15": 77.5,
+          "over25": 56.2,
+          "over35": 36.7
+        },
+        "btts": {
+          "yes": 58.4
+        },
+        "corners": {
+          "over85": 64,
+          "over95": 52.4,
+          "over105": 41.1
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.84,
+        "away": 1.42
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 654235,
+      "startsAt": "2026-12-31T17:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Al-Ittihad",
+      "awayTeam": "Al-Taawoun",
+      "providerConfidence": 60.9,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 82.5,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 79.5,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 78.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 68.54,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 60.9,
+          "draw": 21.6,
+          "away": 17.5
+        },
+        "goals": {
+          "over15": 79.5,
+          "over25": 59.5,
+          "over35": 38.3
+        },
+        "btts": {
+          "yes": 56.6
+        },
+        "corners": {
+          "over85": 66.2,
+          "over95": 54.7,
+          "over105": 43.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.91,
+        "away": 1.15
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 607459,
+      "startsAt": "2027-01-01T04:00:00Z",
+      "sport": "Fotbal",
+      "competition": "A-League Men",
+      "homeTeam": "Auckland FC",
+      "awayTeam": "Adelaide United",
+      "providerConfidence": 46.67,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 80.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 75.4,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 71.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.8,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 46.7,
+          "draw": 24.6,
+          "away": 28.7
+        },
+        "goals": {
+          "over15": 80.9,
+          "over25": 61.5,
+          "over35": 39.8
+        },
+        "btts": {
+          "yes": 62.7
+        },
+        "corners": {
+          "over85": 66.8,
+          "over95": 55.3,
+          "over105": 44.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.87,
+        "away": 1.17
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 661341,
+      "startsAt": "2027-01-01T04:45:00Z",
+      "sport": "Fotbal",
+      "competition": "Emperor Cup",
+      "homeTeam": "Kashima Antlers",
+      "awayTeam": "Gamba Osaka",
+      "providerConfidence": 45.51,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.6,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 73.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 59.75,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 45.5,
+          "draw": 28.1,
+          "away": 26.4
+        },
+        "goals": {
+          "over15": 74.6,
+          "over25": 51.5,
+          "over35": 34.6
+        },
+        "btts": {
+          "yes": 55.4
+        },
+        "corners": {
+          "over85": 58.9,
+          "over95": 47.1,
+          "over105": 35.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 2.44,
+        "away": 1.1
+      },
+      "mostLikelyScore": "2-1"
+    },
+    {
+      "id": 607460,
+      "startsAt": "2027-01-01T08:00:00Z",
+      "sport": "Fotbal",
+      "competition": "A-League Men",
+      "homeTeam": "Western Sydney Wanderers",
+      "awayTeam": "Macarthur FC",
+      "providerConfidence": 58.61,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 81.7,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 79.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 78.7,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 69.5,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 58.6,
+          "draw": 21.2,
+          "away": 20.1
+        },
+        "goals": {
+          "over15": 81.7,
+          "over25": 63.3,
+          "over35": 40.9
+        },
+        "btts": {
+          "yes": 60.9
+        },
+        "corners": {
+          "over85": 68.9,
+          "over95": 57.5,
+          "over105": 46.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.65,
+        "away": 1.37
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214267,
+      "startsAt": "2027-01-01T12:30:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Millwall",
+      "awayTeam": "Wolverhampton",
+      "providerConfidence": 52.07,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 77.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.9,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.79,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 22.8,
+          "draw": 25.2,
+          "away": 52.1
+        },
+        "goals": {
+          "over15": 74,
+          "over25": 52.5,
+          "over35": 30.5
+        },
+        "btts": {
+          "yes": 53.7
+        },
+        "corners": {
+          "over85": 68.1,
+          "over95": 56.6,
+          "over105": 45.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.42,
+        "away": 1.15
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 654236,
+      "startsAt": "2027-01-01T12:50:00Z",
+      "sport": "Fotbal",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Abha",
+      "awayTeam": "Al-Fateh",
+      "providerConfidence": 40.34,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 73.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.9,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 70.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.5,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 40.3,
+          "draw": 27,
+          "away": 32.6
+        },
+        "goals": {
+          "over15": 73.8,
+          "over25": 50.9,
+          "over35": 29.5
+        },
+        "btts": {
+          "yes": 55.3
+        },
+        "corners": {
+          "over85": 64.6,
+          "over95": 52.9,
+          "over105": 41.7
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.25,
+        "away": 1.36
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 654237,
+      "startsAt": "2027-01-01T14:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Neom SC",
+      "awayTeam": "Al-Ahli",
+      "providerConfidence": 50.64,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 80.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 75.9,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 74.6,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.39,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 25.3,
+          "draw": 24,
+          "away": 50.6
+        },
+        "goals": {
+          "over15": 80.3,
+          "over25": 61,
+          "over35": 38.9
+        },
+        "btts": {
+          "yes": 60.8
+        },
+        "corners": {
+          "over85": 53.6,
+          "over95": 41.8,
+          "over105": 29.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.13,
+        "away": 1.85
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224311,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Barnsley",
+      "awayTeam": "Notts County",
+      "providerConfidence": 38.28,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.3,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 65.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 60.68,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 35,
+          "draw": 26.7,
+          "away": 38.3
+        },
+        "goals": {
+          "over15": 76,
+          "over25": 54.8,
+          "over35": 34.2
+        },
+        "btts": {
+          "yes": 58.5
+        },
+        "corners": {
+          "over85": 71,
+          "over95": 59.8,
+          "over105": 49.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.31,
+        "away": 1.66
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224819,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Walsall",
+      "awayTeam": "Cheltenham Town",
+      "providerConfidence": 57.08,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 80.1,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 79.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 77.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.69,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 57.1,
+          "draw": 23,
+          "away": 20
+        },
+        "goals": {
+          "over15": 79.1,
+          "over25": 58.4,
+          "over35": 36.7
+        },
+        "btts": {
+          "yes": 56.6
+        },
+        "corners": {
+          "over85": 66.8,
+          "over95": 55.3,
+          "over105": 44.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.89,
+        "away": 1.07
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224813,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Crewe Alexandra",
+      "awayTeam": "Oldham Athletic",
+      "providerConfidence": 38.02,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.1,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 71.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.29,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 38,
+          "draw": 27.8,
+          "away": 34.1
+        },
+        "goals": {
+          "over15": 72.1,
+          "over25": 49.4,
+          "over35": 28.1
+        },
+        "btts": {
+          "yes": 53.8
+        },
+        "corners": {
+          "over85": 61.9,
+          "over95": 50.2,
+          "over105": 38.7
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.43,
+        "away": 1.26
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224315,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Reading",
+      "awayTeam": "Milton Keynes Dons",
+      "providerConfidence": 49.34,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.3,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.7,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 74.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.56,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 49.3,
+          "draw": 25.2,
+          "away": 25.4
+        },
+        "goals": {
+          "over15": 77.3,
+          "over25": 56.7,
+          "over35": 35.7
+        },
+        "btts": {
+          "yes": 58.1
+        },
+        "corners": {
+          "over85": 62.1,
+          "over95": 50.4,
+          "over105": 38.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.64,
+        "away": 1.35
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224312,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Blackpool",
+      "awayTeam": "Doncaster Rovers",
+      "providerConfidence": 37.06,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.7,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 67.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.05,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 37.1,
+          "draw": 26.3,
+          "away": 36.6
+        },
+        "goals": {
+          "over15": 75.9,
+          "over25": 54.4,
+          "over35": 32.5
+        },
+        "btts": {
+          "yes": 57.6
+        },
+        "corners": {
+          "over85": 70.7,
+          "over95": 59.5,
+          "over105": 49.1
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.43,
+        "away": 1.3
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214265,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Derby County",
+      "awayTeam": "Blackburn Rovers",
+      "providerConfidence": 42.96,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.1,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 71.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.12,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 43,
+          "draw": 27.9,
+          "away": 29.1
+        },
+        "goals": {
+          "over15": 72.4,
+          "over25": 49.7,
+          "over35": 28.8
+        },
+        "btts": {
+          "yes": 53.9
+        },
+        "corners": {
+          "over85": 65.8,
+          "over95": 54.2,
+          "over105": 43.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.42,
+        "away": 1.19
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214262,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Birmingham City",
+      "awayTeam": "Portsmouth",
+      "providerConfidence": 52.8,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 79.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.4,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 73.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.38,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 52.8,
+          "draw": 26.6,
+          "away": 20.6
+        },
+        "goals": {
+          "over15": 70.3,
+          "over25": 46.6,
+          "over35": 26.8
+        },
+        "btts": {
+          "yes": 48.4
+        },
+        "corners": {
+          "over85": 63.3,
+          "over95": 51.6,
+          "over105": 40.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.7,
+        "away": 1
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214271,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Watford",
+      "awayTeam": "Queens Park Rangers",
+      "providerConfidence": 45.79,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.8,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.7,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 72.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 65.07,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 27.9,
+          "draw": 26.3,
+          "away": 45.8
+        },
+        "goals": {
+          "over15": 74.8,
+          "over25": 52.7,
+          "over35": 31.1
+        },
+        "btts": {
+          "yes": 55.6
+        },
+        "corners": {
+          "over85": 63,
+          "over95": 51.3,
+          "over105": 40
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.37,
+        "away": 1.33
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224817,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Rochdale",
+      "awayTeam": "Chesterfield",
+      "providerConfidence": 55.32,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 78.9,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 76.4,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 68.71,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 21.1,
+          "draw": 23.6,
+          "away": 55.3
+        },
+        "goals": {
+          "over15": 77.9,
+          "over25": 56.3,
+          "over35": 34.8
+        },
+        "btts": {
+          "yes": 55.8
+        },
+        "corners": {
+          "over85": 59.7,
+          "over95": 47.9,
+          "over105": 36.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.53,
+        "away": 1.4
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224811,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Accrington Stanley",
+      "awayTeam": "Shrewsbury Town",
+      "providerConfidence": 46.76,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 73.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.3,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 46.8,
+          "draw": 26.8,
+          "away": 26.5
+        },
+        "goals": {
+          "over15": 72.2,
+          "over25": 48.6,
+          "over35": 28.7
+        },
+        "btts": {
+          "yes": 52.3
+        },
+        "corners": {
+          "over85": 58.9,
+          "over95": 47.1,
+          "over105": 35.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.74,
+        "away": 1.08
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214263,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Bristol City",
+      "awayTeam": "West Ham United",
+      "providerConfidence": 56.45,
+      "providerSignals": [
+        {
+          "label": "X2",
+          "probability": 80.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 75.9,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 69.03,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 19.4,
+          "draw": 24.1,
+          "away": 56.5
+        },
+        "goals": {
+          "over15": 75,
+          "over25": 53.8,
+          "over35": 32.5
+        },
+        "btts": {
+          "yes": 53.1
+        },
+        "corners": {
+          "over85": 69.4,
+          "over95": 58.1,
+          "over105": 47.5
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.33,
+        "away": 1.5
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214266,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Middlesbrough",
+      "awayTeam": "Preston North End",
+      "providerConfidence": 76.58,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 91.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 85.3,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 82.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 73.28,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 76.6,
+          "draw": 14.8,
+          "away": 8.7
+        },
+        "goals": {
+          "over15": 82.8,
+          "over25": 65.4,
+          "over35": 42.3
+        },
+        "btts": {
+          "yes": 49.3
+        },
+        "corners": {
+          "over85": 70.6,
+          "over95": 59.3,
+          "over105": 48.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 2.06,
+        "away": 0.84
+      },
+      "mostLikelyScore": "2-0"
+    },
+    {
+      "id": 214273,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Bolton Wanderers",
+      "providerConfidence": 51.48,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 77.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.8,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 72.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.1,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 51.5,
+          "draw": 26.2,
+          "away": 22.3
+        },
+        "goals": {
+          "over15": 72.1,
+          "over25": 49,
+          "over35": 29
+        },
+        "btts": {
+          "yes": 51.4
+        },
+        "corners": {
+          "over85": 62.2,
+          "over95": 50.5,
+          "over105": 39
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.61,
+        "away": 1.23
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214269,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Southampton",
+      "awayTeam": "Cardiff City",
+      "providerConfidence": 52.3,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 85.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 77.4,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 74.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 66.09,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 52.3,
+          "draw": 22.6,
+          "away": 25.1
+        },
+        "goals": {
+          "over15": 85.7,
+          "over25": 69.9,
+          "over35": 48.2
+        },
+        "btts": {
+          "yes": 68.3
+        },
+        "corners": {
+          "over85": 72.3,
+          "over95": 61.3,
+          "over105": 51.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.85,
+        "away": 1.38
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224316,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Sheffield Wednesday",
+      "awayTeam": "Huddersfield Town",
+      "providerConfidence": 45.7,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 76.5,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.5,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 71.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.91,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 28.8,
+          "draw": 25.5,
+          "away": 45.7
+        },
+        "goals": {
+          "over15": 76.5,
+          "over25": 54.8,
+          "over35": 33.4
+        },
+        "btts": {
+          "yes": 57
+        },
+        "corners": {
+          "over85": 66.7,
+          "over95": 55.2,
+          "over105": 44.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.14,
+        "away": 1.71
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224314,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Leyton Orient",
+      "awayTeam": "Oxford United",
+      "providerConfidence": 38.72,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.3,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 68.7,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.02,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 34.6,
+          "draw": 26.7,
+          "away": 38.7
+        },
+        "goals": {
+          "over15": 74.7,
+          "over25": 52.6,
+          "over35": 31.3
+        },
+        "btts": {
+          "yes": 56.6
+        },
+        "corners": {
+          "over85": 69.2,
+          "over95": 57.9,
+          "over105": 47.3
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.5,
+        "away": 1.19
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224318,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Wycombe Wanderers",
+      "awayTeam": "Leicester City",
+      "providerConfidence": 43.54,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 79.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.8,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 69.7,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.25,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 30.3,
+          "draw": 26.2,
+          "away": 43.5
+        },
+        "goals": {
+          "over15": 79.4,
+          "over25": 58.8,
+          "over35": 37.3
+        },
+        "btts": {
+          "yes": 61.6
+        },
+        "corners": {
+          "over85": 68.8,
+          "over95": 57.5,
+          "over105": 46.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.6,
+        "away": 1.34
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224317,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Wigan Athletic",
+      "awayTeam": "Bradford City",
+      "providerConfidence": 41.62,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 74.6,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.2,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 71.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.72,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 30.6,
+          "draw": 27.8,
+          "away": 41.6
+        },
+        "goals": {
+          "over15": 71.1,
+          "over25": 47.6,
+          "over35": 25.4
+        },
+        "btts": {
+          "yes": 52.3
+        },
+        "corners": {
+          "over85": 68.1,
+          "over95": 56.7,
+          "over105": 45.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.05,
+        "away": 1.24
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224313,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "Bromley",
+      "awayTeam": "Stevenage",
+      "providerConfidence": 43.66,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 75.4,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 72.4,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 71.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 63.66,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 27.6,
+          "draw": 28.7,
+          "away": 43.7
+        },
+        "goals": {
+          "over15": 69.2,
+          "over25": 45.1,
+          "over35": 24.6
+        },
+        "btts": {
+          "yes": 50.3
+        },
+        "corners": {
+          "over85": 62.3,
+          "over95": 50.6,
+          "over105": 39.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.29,
+        "away": 1.12
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224310,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League One",
+      "homeTeam": "AFC Wimbledon",
+      "awayTeam": "Peterborough United",
+      "providerConfidence": 40.57,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.2,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73.5,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 67.8,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.92,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 32.9,
+          "draw": 26.5,
+          "away": 40.6
+        },
+        "goals": {
+          "over15": 75.2,
+          "over25": 53.5,
+          "over35": 32.2
+        },
+        "btts": {
+          "yes": 57.1
+        },
+        "corners": {
+          "over85": 65.5,
+          "over95": 53.9,
+          "over105": 42.8
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.4,
+        "away": 1.37
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224816,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Port Vale",
+      "awayTeam": "Fleetwood Town",
+      "providerConfidence": 45.79,
+      "providerSignals": [
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 74.7,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 73.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.1,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.43,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 45.8,
+          "draw": 27.9,
+          "away": 26.3
+        },
+        "goals": {
+          "over15": 69.8,
+          "over25": 46,
+          "over35": 25.3
+        },
+        "btts": {
+          "yes": 50.3
+        },
+        "corners": {
+          "over85": 62.4,
+          "over95": 50.6,
+          "over105": 39.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.35,
+        "away": 1.15
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224814,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Grimsby Town",
+      "awayTeam": "Tranmere Rovers",
+      "providerConfidence": 51.02,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 77.7,
+          "recommended": false
+        },
+        {
+          "label": "1X",
+          "probability": 76.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 74.9,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.31,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 51,
+          "draw": 25.1,
+          "away": 23.9
+        },
+        "goals": {
+          "over15": 77.7,
+          "over25": 55.8,
+          "over35": 35.1
+        },
+        "btts": {
+          "yes": 57.1
+        },
+        "corners": {
+          "over85": 71.1,
+          "over95": 59.9,
+          "over105": 49.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.9,
+        "away": 1.12
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224812,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Colchester United",
+      "awayTeam": "Rotherham United",
+      "providerConfidence": 44.04,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 73.2,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.9,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 71.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 61.98,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 44,
+          "draw": 27,
+          "away": 28.9
+        },
+        "goals": {
+          "over15": 73.2,
+          "over25": 50.5,
+          "over35": 28.5
+        },
+        "btts": {
+          "yes": 53.9
+        },
+        "corners": {
+          "over85": 57.8,
+          "over95": 46,
+          "over105": 34.2
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.6,
+        "away": 0.97
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214270,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Swansea City",
+      "awayTeam": "Charlton Athletic",
+      "providerConfidence": 56.48,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 80.7,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 75.8,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 75.3,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 67.68,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 56.5,
+          "draw": 24.2,
+          "away": 19.3
+        },
+        "goals": {
+          "over15": 75.3,
+          "over25": 53,
+          "over35": 31.2
+        },
+        "btts": {
+          "yes": 52.3
+        },
+        "corners": {
+          "over85": 64.7,
+          "over95": 53.1,
+          "over105": 41.9
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.61,
+        "away": 1.1
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214272,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "West Bromwich Albion",
+      "awayTeam": "Stoke City",
+      "providerConfidence": 50.15,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 77.8,
+          "recommended": false
+        },
+        {
+          "label": "Sub 3.5 goluri",
+          "probability": 76.1,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 72.2,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 64.14,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 50.1,
+          "draw": 27.7,
+          "away": 22.1
+        },
+        "goals": {
+          "over15": 67.1,
+          "over25": 43,
+          "over35": 23.9
+        },
+        "btts": {
+          "yes": 46.5
+        },
+        "corners": {
+          "over85": 65.3,
+          "over95": 53.8,
+          "over105": 42.6
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.68,
+        "away": 0.95
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 214268,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "Championship",
+      "homeTeam": "Norwich City",
+      "awayTeam": "Lincoln City",
+      "providerConfidence": 59.68,
+      "providerSignals": [
+        {
+          "label": "1X",
+          "probability": 82.3,
+          "recommended": false
+        },
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 78,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 77.5,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 69.87,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 59.7,
+          "draw": 22.6,
+          "away": 17.8
+        },
+        "goals": {
+          "over15": 78,
+          "over25": 57.7,
+          "over35": 35.7
+        },
+        "btts": {
+          "yes": 55.1
+        },
+        "corners": {
+          "over85": 61.6,
+          "over95": 49.9,
+          "over105": 38.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.61,
+        "away": 1.31
+      },
+      "mostLikelyScore": "1-1"
+    },
+    {
+      "id": 224815,
+      "startsAt": "2027-01-01T15:00:00Z",
+      "sport": "Fotbal",
+      "competition": "League Two",
+      "homeTeam": "Newport County",
+      "awayTeam": "Barnet",
+      "providerConfidence": 41.97,
+      "providerSignals": [
+        {
+          "label": "Peste 1.5 goluri",
+          "probability": 74.9,
+          "recommended": false
+        },
+        {
+          "label": "12",
+          "probability": 73,
+          "recommended": false
+        },
+        {
+          "label": "X2",
+          "probability": 69,
+          "recommended": false
+        }
+      ],
+      "providerRecommended": false,
+      "contextScore": 62.03,
+      "contextSignals": [],
+      "contextMissing": [
+        "Formă echipe",
+        "Confruntări directe",
+        "Lot și line-up",
+        "Antrenori",
+        "Arbitru",
+        "Deplasare",
+        "Condiții meci"
+      ],
+      "modelMarkets": {
+        "matchResult": {
+          "home": 31,
+          "draw": 27,
+          "away": 42
+        },
+        "goals": {
+          "over15": 74.9,
+          "over25": 52,
+          "over35": 31.6
+        },
+        "btts": {
+          "yes": 56.1
+        },
+        "corners": {
+          "over85": 61.6,
+          "over95": 49.9,
+          "over105": 38.4
+        }
+      },
+      "oddsStatus": "pending",
+      "oddsUpdatedAt": null,
+      "oddsNextUpdateAt": null,
+      "oddsRefreshSeconds": null,
+      "oddsUpdateReason": null,
+      "selections": [],
+      "expectedGoals": {
+        "home": 1.25,
+        "away": 1.65
       },
       "mostLikelyScore": "1-1"
     }
